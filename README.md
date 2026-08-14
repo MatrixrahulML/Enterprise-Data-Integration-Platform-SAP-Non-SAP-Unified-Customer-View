@@ -24,7 +24,7 @@ Payments (REST API / JSON)    ─┘                              + customer_360
 
 ## Why this project
 
-The job posting this was built against asks for exactly this shape of
+this was built against asks for exactly this shape of
 work: *"Integrate SAP & non-SAP data sources," "Develop scalable ETL/ELT
 pipelines," "Create dashboards and analytics," "Develop AI, GenAI &
 Machine Learning solutions," "Ensure data quality, governance, security &
