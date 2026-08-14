@@ -1,0 +1,1030 @@
+crm_customer_id,sap_customer_ref,interaction_date,lead_source,pipeline_stage,deal_value_usd,account_owner,notes
+CRM-10000,100000,02/09/2024,Partner,Lead,24346.75,S. Iyer,Escalated to account manager
+CRM-10000,100000,03/01/2023,Email Campaign,Qualified,19797.23,A. Torres,Interested in bulk pricing
+CRM-10001,100001,03/02/2023,Email Campaign,Lead,,L. Fontaine,
+CRM-10001,100001,08/19/2024,Website Form,Closed Won,2706.72,M. Becker,Follow up next quarter
+CRM-10001,100001,07/24/2024,Trade Show,Proposal Sent,24560.52,R. Alsaadi,Requested product demo
+CRM-10001,100001,07/27/2024,Partner,Qualified,25918.6,M. Becker,Requested product demo
+CRM-10002,100002,07/31/2024,Website Form,Closed Won,30777.8,J. Novak,Requested product demo
+CRM-10003,100003,01/06/2024,Referral,Qualified,,L. Fontaine,Interested in bulk pricing
+CRM-10003,100003,03/25/2023,Email Campaign,Proposal Sent,39443.62,L. Fontaine,
+CRM-10003,100003,10/22/2023,Email Campaign,Lead,19106.47,S. Iyer,Interested in bulk pricing
+CRM-10003,100003,05/15/2024,Cold Call,Lead,,A. Torres,Escalated to account manager
+CRM-10004,100004,12/15/2023,Partner,Proposal Sent,26305.34,J. Novak,Follow up next quarter
+CRM-10004,100004,05/10/2025,Website Form,Proposal Sent,30054.77,A. Torres,
+CRM-10004,100004,12/19/2024,Referral,Closed Lost,30815.05,J. Novak,Requested product demo
+CRM-10005,100005,01/24/2023,Cold Call,Proposal Sent,5710.76,A. Torres,Interested in bulk pricing
+CRM-10005,100005,02/25/2025,Referral,Qualified,,J. Novak,
+CRM-10005,100005,07/27/2025,Cold Call,Lead,18373.17,S. Iyer,Interested in bulk pricing
+CRM-10006,100006,12/24/2024,Cold Call,Proposal Sent,17429.64,M. Becker,Interested in bulk pricing
+CRM-10006,100006,03/26/2023,Trade Show,Qualified,10883.46,J. Novak,Escalated to account manager
+CRM-10006,100006,07/06/2023,Referral,Proposal Sent,19143.12,S. Iyer,Escalated to account manager
+CRM-10007,100007,12/08/2024,Email Campaign,Closed Won,33420.42,J. Novak,
+CRM-10007,100007,03/28/2025,Email Campaign,Negotiation,18038.34,J. Novak,
+CRM-10008,100008,03/10/2023,Trade Show,Negotiation,15632.39,A. Torres,Follow up next quarter
+CRM-10008,100008,01/01/2023,Email Campaign,Qualified,42728.22,R. Alsaadi,Follow up next quarter
+CRM-10009,100009,09/20/2024,Cold Call,Qualified,43018.33,R. Alsaadi,Requested product demo
+CRM-10009,100009,04/30/2024,Website Form,Lead,,J. Novak,
+CRM-10010,100010,05/28/2023,Website Form,Closed Lost,12281.68,L. Fontaine,Interested in bulk pricing
+CRM-10011,100011,06/24/2024,Referral,Qualified,41179.49,R. Alsaadi,Requested product demo
+CRM-10011,100011,10/20/2024,Website Form,Closed Lost,,R. Alsaadi,Requested product demo
+CRM-10013,100013,06/29/2024,Email Campaign,Closed Won,10425.35,M. Becker,Interested in bulk pricing
+CRM-10013,100013,04/17/2025,Cold Call,Closed Lost,,M. Becker,Escalated to account manager
+CRM-10014,100014,01/29/2023,Referral,Negotiation,31317.23,S. Iyer,
+CRM-10015,100015,01/09/2024,Website Form,Qualified,21418.56,S. Iyer,Interested in bulk pricing
+CRM-10015,100015,05/09/2024,Email Campaign,Closed Won,,J. Novak,
+CRM-10015,100015,12/19/2023,Partner,Lead,,A. Torres,
+CRM-10016,100016,05/04/2024,Trade Show,Negotiation,,S. Iyer,Follow up next quarter
+CRM-10016,100016,03/31/2025,Partner,Negotiation,33579.2,A. Torres,
+CRM-10017,100017,01/29/2023,Trade Show,Closed Won,,L. Fontaine,Interested in bulk pricing
+CRM-10017,100017,09/18/2024,Email Campaign,Negotiation,16093.13,R. Alsaadi,Escalated to account manager
+CRM-10018,100018,03/29/2025,Partner,Closed Lost,33852.58,M. Becker,
+CRM-10020,100020,01/29/2023,Referral,Qualified,11204.0,R. Alsaadi,Requested product demo
+CRM-10020,100020,09/23/2023,Email Campaign,Negotiation,,A. Torres,
+CRM-10021,100021,11/09/2024,Email Campaign,Closed Won,41338.59,R. Alsaadi,Interested in bulk pricing
+CRM-10021,100021,06/28/2024,Trade Show,Closed Won,39339.85,M. Becker,Escalated to account manager
+CRM-10021,100021,01/05/2023,Trade Show,Qualified,28050.01,A. Torres,Escalated to account manager
+CRM-10021,100021,03/05/2023,Referral,Closed Lost,25217.16,A. Torres,Escalated to account manager
+CRM-10022,100022,10/11/2023,Website Form,Lead,25496.96,A. Torres,
+CRM-10022,100022,11/30/2023,Email Campaign,Closed Won,9373.44,S. Iyer,
+CRM-10023,100023,06/03/2024,Trade Show,Closed Lost,39480.96,S. Iyer,Escalated to account manager
+CRM-10023,100023,07/03/2025,Trade Show,Negotiation,5912.18,J. Novak,Requested product demo
+CRM-10023,100023,03/16/2023,Partner,Qualified,9964.7,S. Iyer,Follow up next quarter
+CRM-10023,100023,07/07/2025,Trade Show,Closed Lost,16795.16,S. Iyer,Interested in bulk pricing
+CRM-10025,100025,02/12/2024,Cold Call,Qualified,,M. Becker,Interested in bulk pricing
+CRM-10026,100026,12/14/2023,Cold Call,Qualified,4602.63,S. Iyer,Follow up next quarter
+CRM-10026,100026,12/13/2023,Email Campaign,Negotiation,1304.65,S. Iyer,Escalated to account manager
+CRM-10026,100026,09/30/2024,Referral,Closed Won,,A. Torres,Interested in bulk pricing
+CRM-10026,100026,06/16/2025,Website Form,Lead,2261.67,M. Becker,Requested product demo
+CRM-10027,100027,05/19/2025,Partner,Proposal Sent,24378.65,R. Alsaadi,Escalated to account manager
+CRM-10027,100027,05/21/2024,Partner,Proposal Sent,3059.93,L. Fontaine,Interested in bulk pricing
+CRM-10027,100027,03/11/2024,Website Form,Proposal Sent,,L. Fontaine,Follow up next quarter
+CRM-10027,100027,03/31/2025,Referral,Lead,10397.16,S. Iyer,Follow up next quarter
+CRM-10028,100028,07/20/2024,Cold Call,Proposal Sent,2422.65,L. Fontaine,Interested in bulk pricing
+CRM-10028,100028,04/23/2023,Trade Show,Proposal Sent,9478.69,S. Iyer,
+CRM-10028,100028,11/09/2023,Email Campaign,Qualified,22753.94,M. Becker,Requested product demo
+CRM-10029,100029,09/14/2023,Website Form,Lead,23001.6,M. Becker,Escalated to account manager
+CRM-10030,100030,04/19/2023,Partner,Closed Lost,22527.57,J. Novak,Escalated to account manager
+CRM-10030,100030,11/12/2023,Partner,Qualified,,S. Iyer,Interested in bulk pricing
+CRM-10030,100030,05/02/2025,Partner,Closed Lost,18509.05,S. Iyer,Follow up next quarter
+CRM-10030,100030,05/07/2025,Trade Show,Lead,33469.57,S. Iyer,
+CRM-10031,100031,11/12/2024,Cold Call,Closed Won,13046.03,M. Becker,
+CRM-10032,100032,07/09/2023,Trade Show,Proposal Sent,12214.32,S. Iyer,Escalated to account manager
+CRM-10032,100032,11/28/2023,Trade Show,Lead,,S. Iyer,Interested in bulk pricing
+CRM-10032,100032,01/01/2024,Trade Show,Lead,4233.13,S. Iyer,Escalated to account manager
+CRM-10032,100032,11/02/2024,Trade Show,Qualified,720.3,S. Iyer,Follow up next quarter
+CRM-10033,100033,02/08/2024,Website Form,Proposal Sent,10860.03,R. Alsaadi,Escalated to account manager
+CRM-10035,100035,02/21/2025,Referral,Closed Lost,,M. Becker,Requested product demo
+CRM-10035,100035,01/11/2025,Email Campaign,Closed Lost,37206.14,L. Fontaine,Escalated to account manager
+CRM-10035,100035,10/04/2024,Cold Call,Closed Lost,,R. Alsaadi,Interested in bulk pricing
+CRM-10035,100035,07/20/2025,Email Campaign,Closed Won,36674.29,A. Torres,
+CRM-10036,100036,03/29/2023,Website Form,Lead,16551.48,A. Torres,
+CRM-10036,100036,05/05/2025,Cold Call,Closed Won,1338.41,R. Alsaadi,
+CRM-10037,100037,01/04/2023,Cold Call,Lead,,R. Alsaadi,Escalated to account manager
+CRM-10037,100037,04/05/2023,Partner,Closed Won,33287.08,S. Iyer,Follow up next quarter
+CRM-10037,100037,05/16/2025,Referral,Qualified,,M. Becker,Interested in bulk pricing
+CRM-10038,100038,05/20/2024,Cold Call,Lead,30924.5,A. Torres,Escalated to account manager
+CRM-10038,100038,10/09/2024,Partner,Qualified,7060.42,S. Iyer,
+CRM-10038,100038,01/31/2025,Partner,Proposal Sent,6438.12,J. Novak,Follow up next quarter
+CRM-10038,100038,05/12/2024,Referral,Closed Lost,10187.36,J. Novak,Requested product demo
+CRM-10039,100039,04/20/2024,Cold Call,Negotiation,,R. Alsaadi,Interested in bulk pricing
+CRM-10039,100039,11/16/2023,Website Form,Negotiation,20924.2,R. Alsaadi,
+CRM-10039,100039,10/03/2023,Cold Call,Qualified,,M. Becker,Follow up next quarter
+CRM-10040,100040,02/04/2025,Email Campaign,Proposal Sent,,M. Becker,Escalated to account manager
+CRM-10040,100040,04/19/2025,Partner,Closed Won,5514.15,S. Iyer,Interested in bulk pricing
+CRM-10041,100041,02/08/2024,Website Form,Qualified,22380.48,J. Novak,
+CRM-10041,100041,11/06/2023,Partner,Qualified,17236.72,A. Torres,Requested product demo
+CRM-10041,100041,01/02/2023,Referral,Proposal Sent,,A. Torres,Interested in bulk pricing
+CRM-10041,100041,12/31/2024,Website Form,Closed Lost,17063.88,J. Novak,
+CRM-10043,100043,08/05/2025,Cold Call,Proposal Sent,,S. Iyer,Follow up next quarter
+CRM-10043,100043,02/22/2023,Partner,Proposal Sent,7126.69,S. Iyer,
+CRM-10043,100043,06/07/2024,Referral,Qualified,,J. Novak,Follow up next quarter
+CRM-10044,100044,07/24/2025,Email Campaign,Closed Won,4085.67,L. Fontaine,
+CRM-10044,100044,04/06/2024,Email Campaign,Qualified,13236.27,A. Torres,Escalated to account manager
+CRM-10044,100044,05/11/2023,Trade Show,Negotiation,13037.7,S. Iyer,
+CRM-10044,100044,01/26/2025,Partner,Proposal Sent,11120.59,J. Novak,Escalated to account manager
+CRM-10045,100045,06/21/2023,Partner,Qualified,22776.91,J. Novak,Escalated to account manager
+CRM-10046,100046,02/16/2025,Cold Call,Negotiation,9062.12,A. Torres,Interested in bulk pricing
+CRM-10046,100046,12/17/2023,Email Campaign,Lead,16889.59,R. Alsaadi,Interested in bulk pricing
+CRM-10046,100046,06/27/2025,Website Form,Closed Lost,,J. Novak,
+CRM-10047,100047,01/21/2024,Referral,Proposal Sent,,J. Novak,Requested product demo
+CRM-10047,100047,08/11/2024,Referral,Qualified,24050.54,M. Becker,Follow up next quarter
+CRM-10048,100048,01/29/2024,Cold Call,Closed Lost,42950.49,A. Torres,Interested in bulk pricing
+CRM-10048,100048,02/03/2023,Cold Call,Closed Lost,,J. Novak,Escalated to account manager
+CRM-10049,100049,02/05/2024,Email Campaign,Negotiation,,M. Becker,Follow up next quarter
+CRM-10050,100050,06/18/2024,Partner,Lead,,L. Fontaine,
+CRM-10050,100050,10/24/2024,Cold Call,Lead,2259.81,M. Becker,Interested in bulk pricing
+CRM-10051,100051,10/22/2024,Partner,Proposal Sent,,L. Fontaine,Requested product demo
+CRM-10052,100052,12/16/2024,Website Form,Lead,23837.43,R. Alsaadi,Interested in bulk pricing
+CRM-10052,100052,02/02/2024,Referral,Qualified,,A. Torres,Follow up next quarter
+CRM-10052,100052,07/04/2024,Referral,Negotiation,14577.89,M. Becker,
+CRM-10052,100052,06/22/2024,Trade Show,Closed Won,43247.33,L. Fontaine,
+CRM-10053,100053,07/18/2023,Cold Call,Closed Lost,4108.6,M. Becker,
+CRM-10054,100054,08/21/2023,Cold Call,Lead,32465.78,S. Iyer,
+CRM-10054,100054,02/10/2024,Trade Show,Lead,,L. Fontaine,Escalated to account manager
+CRM-10054,100054,03/11/2023,Trade Show,Negotiation,,S. Iyer,Interested in bulk pricing
+CRM-10055,100055,09/29/2023,Referral,Lead,,J. Novak,Escalated to account manager
+CRM-10055,100055,07/11/2023,Trade Show,Negotiation,30105.59,R. Alsaadi,Interested in bulk pricing
+CRM-10057,100057,09/02/2024,Trade Show,Negotiation,3176.02,J. Novak,
+CRM-10060,100060,06/19/2023,Referral,Qualified,42146.73,L. Fontaine,
+CRM-10061,100061,05/09/2025,Referral,Proposal Sent,5348.61,A. Torres,Requested product demo
+CRM-10061,100061,03/24/2023,Referral,Negotiation,,A. Torres,Escalated to account manager
+CRM-10061,100061,02/16/2025,Trade Show,Negotiation,37060.03,J. Novak,Follow up next quarter
+CRM-10061,100061,02/20/2023,Partner,Negotiation,24598.04,J. Novak,Interested in bulk pricing
+CRM-10062,100062,02/01/2023,Partner,Negotiation,28330.67,J. Novak,Follow up next quarter
+CRM-10062,100062,01/20/2024,Website Form,Negotiation,41443.41,S. Iyer,Interested in bulk pricing
+CRM-10062,100062,02/04/2025,Website Form,Closed Won,12618.0,R. Alsaadi,Follow up next quarter
+CRM-10062,100062,09/26/2023,Partner,Closed Lost,41628.15,S. Iyer,Follow up next quarter
+CRM-10063,100063,01/25/2023,Trade Show,Lead,43076.61,J. Novak,Requested product demo
+CRM-10065,100065,08/08/2025,Cold Call,Qualified,41932.0,S. Iyer,
+CRM-10065,100065,03/02/2025,Trade Show,Closed Won,38825.29,J. Novak,Requested product demo
+CRM-10066,100066,06/08/2024,Trade Show,Negotiation,,M. Becker,
+CRM-10067,100067,05/08/2024,Email Campaign,Closed Won,44121.38,A. Torres,Follow up next quarter
+CRM-10068,100068,08/02/2023,Website Form,Negotiation,32084.82,J. Novak,Interested in bulk pricing
+CRM-10069,100069,04/16/2024,Email Campaign,Closed Lost,24466.12,L. Fontaine,Follow up next quarter
+CRM-10069,100069,03/09/2025,Referral,Proposal Sent,12411.13,S. Iyer,
+CRM-10069,100069,09/24/2023,Trade Show,Negotiation,11417.64,M. Becker,Requested product demo
+CRM-10069,100069,06/24/2025,Email Campaign,Qualified,18125.1,M. Becker,Escalated to account manager
+CRM-10070,100070,10/31/2024,Cold Call,Lead,21626.94,M. Becker,
+CRM-10072,100072,08/27/2023,Website Form,Lead,43796.95,R. Alsaadi,Interested in bulk pricing
+CRM-10072,100072,03/18/2023,Referral,Closed Won,,J. Novak,Escalated to account manager
+CRM-10072,100072,09/24/2023,Partner,Lead,27028.54,R. Alsaadi,Requested product demo
+CRM-10073,100073,12/15/2023,Trade Show,Lead,11843.66,R. Alsaadi,
+CRM-10073,100073,10/29/2024,Trade Show,Lead,,J. Novak,
+CRM-10073,100073,01/16/2024,Trade Show,Closed Won,9551.65,J. Novak,Escalated to account manager
+CRM-10074,100074,04/14/2023,Cold Call,Closed Lost,28943.6,A. Torres,
+CRM-10074,100074,06/17/2023,Cold Call,Closed Lost,44476.62,L. Fontaine,Requested product demo
+CRM-10074,100074,03/03/2024,Website Form,Proposal Sent,,S. Iyer,
+CRM-10074,100074,03/02/2024,Website Form,Proposal Sent,17887.53,J. Novak,Interested in bulk pricing
+CRM-10076,100076,03/09/2024,Website Form,Lead,39786.29,J. Novak,Interested in bulk pricing
+CRM-10076,100076,05/14/2023,Website Form,Lead,29009.67,J. Novak,Follow up next quarter
+CRM-10077,100077,01/24/2025,Email Campaign,Qualified,13106.63,R. Alsaadi,Interested in bulk pricing
+CRM-10077,100077,08/05/2025,Website Form,Lead,34033.23,M. Becker,Requested product demo
+CRM-10077,100077,05/10/2023,Website Form,Negotiation,27540.19,L. Fontaine,
+CRM-10078,100078,10/17/2024,Trade Show,Closed Won,38162.64,J. Novak,Interested in bulk pricing
+CRM-10078,100078,08/01/2024,Trade Show,Lead,23546.22,J. Novak,Requested product demo
+CRM-10079,100079,01/12/2025,Trade Show,Lead,,L. Fontaine,Follow up next quarter
+CRM-10079,100079,11/14/2024,Referral,Lead,20780.14,L. Fontaine,Requested product demo
+CRM-10080,100080,08/19/2024,Trade Show,Negotiation,16851.53,R. Alsaadi,
+CRM-10080,100080,07/03/2023,Website Form,Lead,22282.82,M. Becker,
+CRM-10080,100080,02/20/2025,Email Campaign,Negotiation,,J. Novak,
+CRM-10081,100081,01/03/2024,Cold Call,Proposal Sent,20167.54,R. Alsaadi,
+CRM-10081,100081,02/11/2023,Website Form,Closed Lost,41534.61,S. Iyer,
+CRM-10082,100082,02/09/2025,Email Campaign,Negotiation,35398.8,A. Torres,Follow up next quarter
+CRM-10084,100084,07/18/2023,Trade Show,Negotiation,36589.27,M. Becker,
+CRM-10085,100085,03/09/2023,Referral,Closed Won,,M. Becker,Requested product demo
+CRM-10085,100085,07/07/2025,Email Campaign,Proposal Sent,,J. Novak,Interested in bulk pricing
+CRM-10086,100086,08/02/2023,Email Campaign,Proposal Sent,11064.26,S. Iyer,Follow up next quarter
+CRM-10086,100086,07/23/2023,Trade Show,Negotiation,42169.97,L. Fontaine,Requested product demo
+CRM-10086,100086,07/05/2025,Cold Call,Qualified,,S. Iyer,Follow up next quarter
+CRM-10086,100086,02/25/2025,Email Campaign,Lead,16510.17,J. Novak,Escalated to account manager
+CRM-10087,100087,09/16/2023,Email Campaign,Closed Lost,,L. Fontaine,Requested product demo
+CRM-10088,100088,08/14/2024,Trade Show,Proposal Sent,4121.66,M. Becker,Interested in bulk pricing
+CRM-10088,100088,09/22/2024,Partner,Lead,23466.75,S. Iyer,
+CRM-10088,100088,06/10/2025,Email Campaign,Closed Lost,,L. Fontaine,Follow up next quarter
+CRM-10089,100089,06/02/2023,Referral,Closed Won,19087.07,S. Iyer,Follow up next quarter
+CRM-10089,100089,05/16/2023,Cold Call,Qualified,2528.47,A. Torres,Follow up next quarter
+CRM-10090,100090,04/19/2023,Email Campaign,Proposal Sent,18889.11,S. Iyer,Escalated to account manager
+CRM-10090,100090,05/17/2023,Trade Show,Proposal Sent,21633.13,M. Becker,Follow up next quarter
+CRM-10090,100090,03/31/2025,Trade Show,Closed Lost,4763.31,L. Fontaine,Interested in bulk pricing
+CRM-10092,100092,04/11/2025,Referral,Lead,37029.19,S. Iyer,Escalated to account manager
+CRM-10092,100092,10/23/2024,Email Campaign,Negotiation,23532.42,J. Novak,Interested in bulk pricing
+CRM-10092,100092,06/19/2023,Website Form,Lead,1622.52,M. Becker,Interested in bulk pricing
+CRM-10092,100092,06/13/2023,Website Form,Lead,25016.07,M. Becker,Interested in bulk pricing
+CRM-10093,100093,04/12/2025,Email Campaign,Qualified,3337.64,L. Fontaine,Follow up next quarter
+CRM-10093,100093,06/29/2025,Partner,Negotiation,,A. Torres,
+CRM-10093,100093,05/14/2025,Cold Call,Closed Lost,,A. Torres,
+CRM-10093,100093,11/02/2024,Cold Call,Qualified,5185.04,M. Becker,
+CRM-10094,100094,07/01/2025,Partner,Closed Lost,,S. Iyer,
+CRM-10094,100094,02/23/2023,Referral,Closed Lost,19904.35,R. Alsaadi,Requested product demo
+CRM-10094,100094,10/30/2023,Partner,Qualified,23080.57,M. Becker,Requested product demo
+CRM-10096,100096,06/13/2023,Partner,Proposal Sent,17797.47,R. Alsaadi,Interested in bulk pricing
+CRM-10096,100096,01/24/2024,Partner,Closed Lost,,R. Alsaadi,
+CRM-10097,100097,05/28/2025,Website Form,Negotiation,,M. Becker,Escalated to account manager
+CRM-10099,100099,09/29/2024,Email Campaign,Lead,8133.8,A. Torres,Follow up next quarter
+CRM-10099,100099,04/25/2023,Website Form,Closed Won,,S. Iyer,Interested in bulk pricing
+CRM-10099,100099,12/18/2024,Website Form,Lead,31321.82,L. Fontaine,Follow up next quarter
+CRM-10099,100099,12/14/2024,Website Form,Closed Lost,38614.16,S. Iyer,Interested in bulk pricing
+CRM-10100,100100,06/19/2025,Partner,Negotiation,9654.69,A. Torres,Follow up next quarter
+CRM-10101,100101,04/24/2025,Partner,Closed Lost,4944.53,A. Torres,
+CRM-10102,100102,12/11/2023,Cold Call,Proposal Sent,11923.25,S. Iyer,Follow up next quarter
+CRM-10102,100102,01/02/2025,Referral,Proposal Sent,,R. Alsaadi,Escalated to account manager
+CRM-10102,100102,05/02/2024,Referral,Closed Won,,J. Novak,Follow up next quarter
+CRM-10103,100103,12/22/2023,Cold Call,Closed Lost,25691.34,L. Fontaine,Follow up next quarter
+CRM-10104,100104,06/24/2023,Cold Call,Lead,13330.89,A. Torres,Follow up next quarter
+CRM-10104,100104,12/23/2023,Cold Call,Lead,35956.35,M. Becker,
+CRM-10104,100104,08/29/2024,Referral,Closed Won,42502.21,S. Iyer,Interested in bulk pricing
+CRM-10106,100106,04/23/2023,Partner,Lead,44604.63,R. Alsaadi,Follow up next quarter
+CRM-10106,100106,10/05/2024,Referral,Proposal Sent,41818.45,L. Fontaine,Follow up next quarter
+CRM-10107,100107,01/16/2024,Trade Show,Proposal Sent,40604.1,R. Alsaadi,Interested in bulk pricing
+CRM-10108,100108,04/16/2024,Trade Show,Closed Won,31170.95,R. Alsaadi,
+CRM-10108,100108,02/04/2023,Referral,Closed Won,7412.04,J. Novak,
+CRM-10109,100109,06/23/2023,Cold Call,Negotiation,11945.97,M. Becker,Interested in bulk pricing
+CRM-10109,100109,12/09/2023,Cold Call,Closed Lost,,M. Becker,Escalated to account manager
+CRM-10109,100109,07/16/2023,Referral,Proposal Sent,,R. Alsaadi,Interested in bulk pricing
+CRM-10110,100110,01/10/2025,Referral,Closed Won,7661.13,S. Iyer,Interested in bulk pricing
+CRM-10110,100110,09/22/2023,Partner,Lead,29776.54,M. Becker,
+CRM-10111,100111,03/24/2025,Referral,Closed Lost,12685.01,A. Torres,
+CRM-10111,100111,07/22/2025,Website Form,Proposal Sent,17781.18,A. Torres,Follow up next quarter
+CRM-10112,100112,12/11/2024,Trade Show,Closed Won,,S. Iyer,
+CRM-10112,100112,01/23/2023,Trade Show,Proposal Sent,18509.74,L. Fontaine,Interested in bulk pricing
+CRM-10112,100112,07/18/2025,Cold Call,Closed Lost,33834.95,J. Novak,Interested in bulk pricing
+CRM-10112,100112,11/14/2024,Partner,Closed Lost,,L. Fontaine,
+CRM-10113,100113,11/26/2024,Trade Show,Closed Lost,19747.53,S. Iyer,
+CRM-10113,100113,12/18/2024,Website Form,Negotiation,18305.87,L. Fontaine,
+CRM-10114,100114,05/09/2024,Cold Call,Lead,18715.84,L. Fontaine,
+CRM-10114,100114,06/12/2025,Trade Show,Closed Lost,973.13,J. Novak,Follow up next quarter
+CRM-10114,100114,02/09/2023,Referral,Closed Won,32371.62,M. Becker,Escalated to account manager
+CRM-10114,100114,12/23/2023,Website Form,Closed Won,9621.7,J. Novak,Escalated to account manager
+CRM-10115,100115,06/18/2024,Referral,Negotiation,,J. Novak,Interested in bulk pricing
+CRM-10115,100115,12/01/2024,Trade Show,Negotiation,42004.79,L. Fontaine,Escalated to account manager
+CRM-10115,100115,12/31/2023,Partner,Lead,17491.73,A. Torres,Follow up next quarter
+CRM-10116,100116,10/05/2024,Partner,Closed Lost,12299.51,M. Becker,Requested product demo
+CRM-10116,100116,01/29/2025,Cold Call,Closed Won,,J. Novak,
+CRM-10116,100116,08/06/2023,Trade Show,Qualified,,A. Torres,
+CRM-10116,100116,07/17/2023,Cold Call,Closed Lost,10556.41,M. Becker,Requested product demo
+CRM-10117,100117,04/24/2024,Referral,Closed Won,35203.18,J. Novak,Requested product demo
+CRM-10117,100117,03/13/2025,Trade Show,Proposal Sent,,L. Fontaine,Requested product demo
+CRM-10117,100117,03/12/2024,Partner,Qualified,36341.93,S. Iyer,Requested product demo
+CRM-10117,100117,09/08/2023,Partner,Proposal Sent,22078.9,R. Alsaadi,
+CRM-10118,100118,06/06/2023,Referral,Negotiation,37341.54,S. Iyer,Interested in bulk pricing
+CRM-10118,100118,06/27/2024,Referral,Closed Lost,29749.99,M. Becker,Follow up next quarter
+CRM-10118,100118,11/02/2024,Referral,Proposal Sent,26242.68,M. Becker,Interested in bulk pricing
+CRM-10119,100119,03/14/2025,Trade Show,Qualified,,R. Alsaadi,Interested in bulk pricing
+CRM-10119,100119,09/16/2024,Partner,Closed Won,,A. Torres,
+CRM-10119,100119,07/12/2025,Email Campaign,Closed Lost,,M. Becker,
+CRM-10120,100120,01/29/2025,Cold Call,Closed Lost,,R. Alsaadi,Follow up next quarter
+CRM-10121,100121,04/26/2025,Trade Show,Negotiation,3101.22,J. Novak,Interested in bulk pricing
+CRM-10121,100121,12/18/2024,Cold Call,Qualified,24509.65,L. Fontaine,Follow up next quarter
+CRM-10122,100122,04/24/2024,Partner,Closed Won,13708.38,J. Novak,Requested product demo
+CRM-10122,100122,03/12/2024,Cold Call,Closed Lost,28848.32,L. Fontaine,
+CRM-10122,100122,01/30/2023,Website Form,Closed Won,33276.09,S. Iyer,Follow up next quarter
+CRM-10123,100123,02/14/2025,Trade Show,Lead,18993.82,M. Becker,Requested product demo
+CRM-10123,100123,04/07/2023,Partner,Proposal Sent,35144.32,R. Alsaadi,Interested in bulk pricing
+CRM-10123,100123,10/18/2023,Cold Call,Proposal Sent,25154.23,S. Iyer,Requested product demo
+CRM-10123,100123,12/30/2023,Cold Call,Negotiation,44300.76,R. Alsaadi,Requested product demo
+CRM-10125,100125,12/05/2023,Trade Show,Proposal Sent,,M. Becker,Escalated to account manager
+CRM-10127,100127,02/13/2024,Partner,Closed Won,,R. Alsaadi,Escalated to account manager
+CRM-10128,100128,04/22/2023,Website Form,Lead,41503.69,R. Alsaadi,
+CRM-10128,100128,03/03/2023,Email Campaign,Closed Won,27943.11,L. Fontaine,
+CRM-10128,100128,12/14/2024,Partner,Closed Won,,A. Torres,Interested in bulk pricing
+CRM-10129,100129,10/02/2024,Trade Show,Lead,39179.66,J. Novak,Follow up next quarter
+CRM-10129,100129,07/25/2025,Partner,Lead,37106.18,S. Iyer,Escalated to account manager
+CRM-10129,100129,12/28/2024,Referral,Proposal Sent,2023.72,A. Torres,
+CRM-10129,100129,08/02/2024,Partner,Closed Won,,A. Torres,
+CRM-10130,100130,04/24/2025,Website Form,Negotiation,41379.02,J. Novak,Follow up next quarter
+CRM-10131,100131,08/31/2024,Email Campaign,Closed Lost,,J. Novak,
+CRM-10131,100131,07/15/2024,Website Form,Lead,9946.32,M. Becker,
+CRM-10131,100131,01/16/2023,Cold Call,Lead,30286.8,A. Torres,Interested in bulk pricing
+CRM-10131,100131,06/09/2025,Website Form,Qualified,12757.34,R. Alsaadi,Interested in bulk pricing
+CRM-10132,100132,08/02/2025,Website Form,Proposal Sent,,L. Fontaine,
+CRM-10132,100132,05/26/2025,Trade Show,Closed Lost,,S. Iyer,
+CRM-10133,100133,04/16/2024,Partner,Proposal Sent,,A. Torres,
+CRM-10133,100133,02/02/2023,Website Form,Lead,29456.04,R. Alsaadi,Follow up next quarter
+CRM-10133,100133,02/03/2024,Referral,Proposal Sent,,M. Becker,
+CRM-10133,100133,09/15/2024,Website Form,Proposal Sent,26085.86,J. Novak,
+CRM-10134,100134,03/27/2025,Website Form,Proposal Sent,,M. Becker,
+CRM-10134,100134,04/01/2025,Cold Call,Negotiation,35487.78,S. Iyer,Escalated to account manager
+CRM-10135,100135,03/04/2023,Email Campaign,Closed Lost,,R. Alsaadi,Requested product demo
+CRM-10135,100135,06/09/2025,Email Campaign,Closed Lost,,M. Becker,Escalated to account manager
+CRM-10135,100135,05/02/2025,Referral,Closed Won,40021.52,J. Novak,
+CRM-10136,100136,04/06/2025,Cold Call,Proposal Sent,14807.9,S. Iyer,
+CRM-10136,100136,06/11/2023,Email Campaign,Lead,6759.8,R. Alsaadi,Interested in bulk pricing
+CRM-10137,100137,12/22/2023,Email Campaign,Lead,22071.93,J. Novak,Interested in bulk pricing
+CRM-10137,100137,03/17/2025,Partner,Qualified,3061.45,J. Novak,
+CRM-10137,100137,12/26/2024,Trade Show,Proposal Sent,916.95,J. Novak,
+CRM-10137,100137,07/07/2024,Website Form,Closed Won,,A. Torres,Interested in bulk pricing
+CRM-10138,100138,06/25/2025,Email Campaign,Proposal Sent,26725.12,M. Becker,Interested in bulk pricing
+CRM-10138,100138,07/16/2023,Website Form,Qualified,,S. Iyer,Requested product demo
+CRM-10138,100138,08/14/2024,Email Campaign,Proposal Sent,23516.17,M. Becker,Interested in bulk pricing
+CRM-10139,100139,01/19/2024,Website Form,Proposal Sent,35536.97,M. Becker,Requested product demo
+CRM-10139,100139,09/03/2024,Website Form,Proposal Sent,27517.58,A. Torres,Follow up next quarter
+CRM-10139,100139,07/29/2023,Email Campaign,Negotiation,10004.45,S. Iyer,
+CRM-10139,100139,04/10/2023,Cold Call,Closed Won,,M. Becker,Requested product demo
+CRM-10140,100140,07/25/2023,Trade Show,Negotiation,2769.39,R. Alsaadi,Requested product demo
+CRM-10140,100140,06/10/2025,Partner,Negotiation,38129.45,A. Torres,Escalated to account manager
+CRM-10140,100140,10/17/2024,Cold Call,Lead,,A. Torres,Requested product demo
+CRM-10141,100141,10/18/2024,Website Form,Closed Lost,8628.83,M. Becker,Requested product demo
+CRM-10141,100141,08/29/2023,Partner,Qualified,42406.26,S. Iyer,Follow up next quarter
+CRM-10144,100144,09/22/2023,Email Campaign,Closed Lost,,J. Novak,Follow up next quarter
+CRM-10145,100145,02/12/2025,Website Form,Qualified,13796.28,R. Alsaadi,
+CRM-10145,100145,02/15/2025,Partner,Lead,17040.12,J. Novak,Follow up next quarter
+CRM-10145,100145,01/19/2024,Cold Call,Negotiation,11111.36,M. Becker,
+CRM-10147,100147,03/29/2025,Website Form,Qualified,,M. Becker,Follow up next quarter
+CRM-10147,100147,09/25/2024,Referral,Closed Lost,20402.41,A. Torres,
+CRM-10148,100148,04/08/2024,Referral,Proposal Sent,,J. Novak,Follow up next quarter
+CRM-10149,100149,12/06/2023,Trade Show,Closed Lost,32260.74,R. Alsaadi,Interested in bulk pricing
+CRM-10149,100149,03/25/2024,Trade Show,Proposal Sent,11480.69,A. Torres,Requested product demo
+CRM-10150,100150,12/09/2023,Trade Show,Proposal Sent,14653.97,J. Novak,Follow up next quarter
+CRM-10150,100150,06/07/2023,Email Campaign,Lead,35548.4,M. Becker,Escalated to account manager
+CRM-10150,100150,05/03/2024,Referral,Lead,9472.17,S. Iyer,
+CRM-10154,100154,03/01/2024,Trade Show,Lead,,S. Iyer,Interested in bulk pricing
+CRM-10154,100154,10/17/2024,Website Form,Negotiation,,S. Iyer,Escalated to account manager
+CRM-10154,100154,05/24/2023,Cold Call,Lead,,R. Alsaadi,Requested product demo
+CRM-10155,100155,02/11/2023,Cold Call,Qualified,8540.55,M. Becker,Escalated to account manager
+CRM-10155,100155,02/27/2025,Trade Show,Closed Lost,27229.01,A. Torres,Escalated to account manager
+CRM-10155,100155,01/18/2025,Cold Call,Proposal Sent,6598.32,L. Fontaine,
+CRM-10155,100155,10/05/2024,Trade Show,Closed Won,946.62,L. Fontaine,
+CRM-10156,100156,06/14/2024,Referral,Proposal Sent,28943.55,J. Novak,Follow up next quarter
+CRM-10157,100157,05/17/2023,Partner,Proposal Sent,25559.18,S. Iyer,Follow up next quarter
+CRM-10157,100157,06/17/2023,Partner,Proposal Sent,38684.25,S. Iyer,Escalated to account manager
+CRM-10157,100157,04/01/2024,Email Campaign,Lead,32299.25,S. Iyer,
+CRM-10157,100157,06/07/2025,Cold Call,Closed Won,,A. Torres,Requested product demo
+CRM-10160,100160,06/27/2024,Email Campaign,Qualified,43550.47,M. Becker,Escalated to account manager
+CRM-10161,100161,11/16/2023,Referral,Closed Won,,A. Torres,Follow up next quarter
+CRM-10162,100162,09/25/2023,Website Form,Closed Won,21145.33,M. Becker,
+CRM-10162,100162,03/30/2024,Website Form,Proposal Sent,,L. Fontaine,Interested in bulk pricing
+CRM-10163,100163,04/21/2024,Cold Call,Closed Won,12943.22,A. Torres,Follow up next quarter
+CRM-10164,100164,07/08/2024,Email Campaign,Qualified,,M. Becker,
+CRM-10164,100164,08/09/2024,Cold Call,Closed Lost,42694.65,A. Torres,
+CRM-10165,100165,09/03/2024,Email Campaign,Closed Won,43686.88,A. Torres,Requested product demo
+CRM-10165,100165,12/13/2023,Cold Call,Qualified,,L. Fontaine,
+CRM-10165,100165,05/13/2025,Email Campaign,Proposal Sent,,R. Alsaadi,Follow up next quarter
+CRM-10165,100165,11/29/2023,Email Campaign,Qualified,,S. Iyer,Interested in bulk pricing
+CRM-10167,100167,01/09/2024,Website Form,Closed Won,14933.59,M. Becker,Escalated to account manager
+CRM-10168,100168,05/23/2023,Cold Call,Negotiation,,J. Novak,
+CRM-10168,100168,02/17/2023,Website Form,Lead,,R. Alsaadi,Requested product demo
+CRM-10170,100170,09/28/2024,Website Form,Proposal Sent,1108.19,M. Becker,Follow up next quarter
+CRM-10171,100171,12/22/2023,Partner,Qualified,26945.87,R. Alsaadi,Requested product demo
+CRM-10171,100171,03/28/2023,Cold Call,Closed Won,7104.13,A. Torres,Escalated to account manager
+CRM-10171,100171,05/15/2023,Referral,Negotiation,12697.98,L. Fontaine,Follow up next quarter
+CRM-10172,100172,05/09/2025,Cold Call,Closed Won,10361.91,J. Novak,Interested in bulk pricing
+CRM-10172,100172,07/15/2024,Partner,Proposal Sent,24887.32,R. Alsaadi,
+CRM-10172,100172,04/25/2024,Referral,Lead,10360.34,R. Alsaadi,Escalated to account manager
+CRM-10173,100173,01/13/2023,Referral,Qualified,,M. Becker,Requested product demo
+CRM-10173,100173,07/24/2024,Referral,Negotiation,39587.58,M. Becker,Requested product demo
+CRM-10173,100173,02/28/2023,Website Form,Qualified,27463.63,S. Iyer,
+CRM-10173,100173,11/04/2024,Website Form,Closed Won,20075.42,L. Fontaine,Follow up next quarter
+CRM-10174,100174,03/02/2024,Referral,Closed Lost,30552.81,R. Alsaadi,Escalated to account manager
+CRM-10174,100174,05/20/2025,Referral,Closed Won,38603.7,J. Novak,Requested product demo
+CRM-10175,100175,02/27/2024,Website Form,Lead,24972.61,A. Torres,
+CRM-10175,100175,02/12/2024,Email Campaign,Qualified,35374.03,R. Alsaadi,Escalated to account manager
+CRM-10176,100176,12/10/2024,Cold Call,Proposal Sent,,S. Iyer,Requested product demo
+CRM-10176,100176,02/05/2024,Email Campaign,Closed Won,29344.95,A. Torres,
+CRM-10176,100176,05/19/2025,Cold Call,Negotiation,8697.42,S. Iyer,Interested in bulk pricing
+CRM-10176,100176,03/22/2024,Email Campaign,Negotiation,4412.87,S. Iyer,Requested product demo
+CRM-10178,100178,11/30/2023,Trade Show,Negotiation,,A. Torres,Follow up next quarter
+CRM-10178,100178,02/18/2023,Referral,Closed Won,,S. Iyer,Escalated to account manager
+CRM-10179,100179,06/13/2024,Email Campaign,Closed Lost,17833.53,S. Iyer,Follow up next quarter
+CRM-10179,100179,08/31/2024,Partner,Proposal Sent,961.89,A. Torres,Escalated to account manager
+CRM-10179,100179,08/23/2023,Website Form,Negotiation,18339.77,R. Alsaadi,Escalated to account manager
+CRM-10179,100179,06/07/2023,Trade Show,Negotiation,20087.27,R. Alsaadi,Escalated to account manager
+CRM-10180,100180,06/24/2023,Referral,Proposal Sent,3841.38,S. Iyer,Escalated to account manager
+CRM-10181,100181,12/07/2024,Referral,Closed Won,,J. Novak,
+CRM-10181,100181,06/10/2023,Email Campaign,Proposal Sent,,M. Becker,Escalated to account manager
+CRM-10181,100181,07/03/2025,Trade Show,Negotiation,28539.37,R. Alsaadi,Follow up next quarter
+CRM-10182,100182,12/09/2024,Cold Call,Lead,,S. Iyer,
+CRM-10183,100183,07/28/2025,Referral,Negotiation,,R. Alsaadi,Follow up next quarter
+CRM-10184,100184,06/29/2023,Cold Call,Closed Won,39265.65,R. Alsaadi,Escalated to account manager
+CRM-10184,100184,05/28/2023,Email Campaign,Qualified,5906.81,M. Becker,Escalated to account manager
+CRM-10185,100185,01/30/2023,Website Form,Lead,23751.03,J. Novak,Escalated to account manager
+CRM-10186,100186,10/27/2024,Website Form,Closed Lost,,S. Iyer,Interested in bulk pricing
+CRM-10187,100187,10/10/2023,Trade Show,Lead,4925.78,R. Alsaadi,Follow up next quarter
+CRM-10187,100187,12/24/2023,Trade Show,Negotiation,1369.9,M. Becker,
+CRM-10187,100187,08/19/2024,Website Form,Negotiation,11104.02,M. Becker,Follow up next quarter
+CRM-10188,100188,11/19/2023,Website Form,Negotiation,27313.59,J. Novak,Follow up next quarter
+CRM-10188,100188,09/06/2023,Partner,Negotiation,26524.5,J. Novak,Requested product demo
+CRM-10189,100189,01/23/2023,Trade Show,Lead,16448.62,M. Becker,Follow up next quarter
+CRM-10189,100189,06/22/2025,Referral,Negotiation,5612.44,R. Alsaadi,
+CRM-10189,100189,12/10/2023,Cold Call,Closed Lost,5986.37,S. Iyer,Escalated to account manager
+CRM-10189,100189,09/08/2023,Cold Call,Qualified,15829.32,J. Novak,Follow up next quarter
+CRM-10190,100190,12/16/2023,Trade Show,Qualified,,A. Torres,Interested in bulk pricing
+CRM-10191,100191,07/22/2024,Cold Call,Negotiation,,M. Becker,Interested in bulk pricing
+CRM-10191,100191,01/12/2024,Referral,Qualified,,J. Novak,
+CRM-10193,100193,05/31/2024,Trade Show,Qualified,,L. Fontaine,Interested in bulk pricing
+CRM-10193,100193,12/24/2024,Referral,Closed Won,,R. Alsaadi,Requested product demo
+CRM-10193,100193,07/01/2024,Trade Show,Negotiation,9958.12,A. Torres,
+CRM-10193,100193,06/09/2024,Website Form,Closed Won,,L. Fontaine,
+CRM-10194,100194,11/15/2023,Website Form,Negotiation,,L. Fontaine,Interested in bulk pricing
+CRM-10194,100194,03/05/2025,Trade Show,Proposal Sent,40163.77,A. Torres,Escalated to account manager
+CRM-10196,100196,07/17/2023,Website Form,Closed Lost,10575.9,M. Becker,
+CRM-10196,100196,02/13/2024,Referral,Proposal Sent,40947.07,L. Fontaine,
+CRM-10196,100196,05/31/2025,Trade Show,Proposal Sent,16812.89,L. Fontaine,
+CRM-10197,100197,01/26/2023,Partner,Closed Lost,11554.73,J. Novak,Requested product demo
+CRM-10197,100197,07/16/2025,Partner,Lead,5627.81,R. Alsaadi,
+CRM-10197,100197,08/13/2023,Partner,Closed Lost,2279.93,M. Becker,
+CRM-10197,100197,07/22/2023,Referral,Qualified,2245.91,S. Iyer,
+CRM-10198,100198,08/01/2024,Trade Show,Closed Won,23674.68,J. Novak,
+CRM-10198,100198,12/01/2024,Email Campaign,Proposal Sent,,A. Torres,
+CRM-10199,100199,06/15/2025,Email Campaign,Closed Won,43848.71,L. Fontaine,Follow up next quarter
+CRM-10200,100200,08/04/2023,Referral,Closed Lost,,J. Novak,
+CRM-10200,100200,01/31/2025,Cold Call,Closed Lost,10325.63,R. Alsaadi,Follow up next quarter
+CRM-10200,100200,12/24/2023,Cold Call,Negotiation,,L. Fontaine,Escalated to account manager
+CRM-10201,100201,06/04/2024,Website Form,Closed Lost,19561.59,R. Alsaadi,Interested in bulk pricing
+CRM-10201,100201,05/16/2024,Trade Show,Lead,,R. Alsaadi,Requested product demo
+CRM-10201,100201,06/28/2023,Email Campaign,Qualified,,L. Fontaine,Interested in bulk pricing
+CRM-10201,100201,07/10/2024,Referral,Qualified,,M. Becker,Requested product demo
+CRM-10202,100202,07/26/2023,Partner,Proposal Sent,31037.32,J. Novak,
+CRM-10203,100203,01/07/2023,Email Campaign,Closed Lost,42145.04,S. Iyer,
+CRM-10203,100203,11/03/2023,Trade Show,Closed Lost,25565.45,S. Iyer,
+CRM-10204,100204,02/17/2025,Trade Show,Closed Lost,27141.41,J. Novak,
+CRM-10204,100204,05/01/2025,Trade Show,Lead,1050.52,J. Novak,Interested in bulk pricing
+CRM-10204,100204,02/14/2023,Website Form,Proposal Sent,5421.49,S. Iyer,
+CRM-10204,100204,04/26/2023,Trade Show,Proposal Sent,25828.76,S. Iyer,Interested in bulk pricing
+CRM-10205,100205,01/12/2023,Cold Call,Negotiation,32412.79,L. Fontaine,Escalated to account manager
+CRM-10206,100206,03/20/2024,Cold Call,Qualified,,S. Iyer,Follow up next quarter
+CRM-10206,100206,01/03/2024,Website Form,Closed Lost,27794.34,L. Fontaine,
+CRM-10206,100206,12/17/2024,Referral,Closed Lost,6670.03,A. Torres,Follow up next quarter
+CRM-10206,100206,03/04/2025,Cold Call,Qualified,8765.2,L. Fontaine,Escalated to account manager
+CRM-10207,100207,04/15/2023,Partner,Proposal Sent,,S. Iyer,
+CRM-10207,100207,07/08/2023,Partner,Proposal Sent,16899.39,R. Alsaadi,Requested product demo
+CRM-10208,100208,09/03/2023,Website Form,Lead,36223.92,L. Fontaine,
+CRM-10208,100208,07/15/2025,Website Form,Qualified,22729.09,M. Becker,Requested product demo
+CRM-10208,100208,09/09/2024,Email Campaign,Closed Lost,31115.29,M. Becker,Interested in bulk pricing
+CRM-10209,100209,04/02/2023,Website Form,Negotiation,10213.25,S. Iyer,Follow up next quarter
+CRM-10209,100209,02/02/2023,Email Campaign,Closed Won,13104.93,L. Fontaine,Follow up next quarter
+CRM-10209,100209,06/10/2024,Partner,Negotiation,,A. Torres,
+CRM-10209,100209,01/10/2023,Partner,Qualified,,M. Becker,
+CRM-10210,100210,04/03/2025,Email Campaign,Closed Lost,9196.01,A. Torres,Escalated to account manager
+CRM-10210,100210,11/28/2023,Email Campaign,Negotiation,24293.94,L. Fontaine,Interested in bulk pricing
+CRM-10210,100210,02/15/2024,Email Campaign,Closed Won,36531.43,L. Fontaine,
+CRM-10210,100210,12/06/2023,Email Campaign,Closed Lost,25915.08,S. Iyer,
+CRM-10211,100211,11/03/2023,Referral,Closed Won,,A. Torres,Interested in bulk pricing
+CRM-10211,100211,08/16/2023,Partner,Closed Lost,4291.69,L. Fontaine,Escalated to account manager
+CRM-10212,100212,01/04/2024,Email Campaign,Qualified,18137.27,A. Torres,Interested in bulk pricing
+CRM-10212,100212,07/04/2023,Trade Show,Closed Won,,M. Becker,Requested product demo
+CRM-10212,100212,10/27/2024,Website Form,Qualified,11693.63,J. Novak,Interested in bulk pricing
+CRM-10212,100212,07/21/2024,Cold Call,Qualified,31504.21,L. Fontaine,Escalated to account manager
+CRM-10214,100214,11/26/2024,Website Form,Negotiation,22889.31,R. Alsaadi,
+CRM-10214,100214,05/08/2025,Website Form,Closed Lost,,L. Fontaine,Escalated to account manager
+CRM-10214,100214,04/15/2023,Cold Call,Closed Lost,8120.86,M. Becker,Escalated to account manager
+CRM-10214,100214,05/01/2024,Website Form,Qualified,28035.93,J. Novak,Interested in bulk pricing
+CRM-10215,100215,01/16/2023,Partner,Closed Won,,J. Novak,Requested product demo
+CRM-10216,100216,03/12/2024,Website Form,Closed Won,,M. Becker,Escalated to account manager
+CRM-10216,100216,04/28/2023,Partner,Proposal Sent,33671.82,S. Iyer,
+CRM-10217,100217,05/06/2023,Trade Show,Proposal Sent,23849.54,S. Iyer,
+CRM-10217,100217,05/15/2024,Website Form,Closed Won,16330.44,S. Iyer,Escalated to account manager
+CRM-10217,100217,04/26/2023,Website Form,Closed Lost,16268.76,L. Fontaine,
+CRM-10218,100218,04/27/2023,Website Form,Negotiation,36130.83,M. Becker,Interested in bulk pricing
+CRM-10218,100218,07/21/2024,Referral,Closed Lost,37711.2,R. Alsaadi,Requested product demo
+CRM-10218,100218,07/05/2024,Partner,Proposal Sent,,A. Torres,Follow up next quarter
+CRM-10218,100218,12/17/2023,Trade Show,Negotiation,39351.12,A. Torres,Follow up next quarter
+CRM-10219,100219,05/13/2025,Cold Call,Qualified,20462.13,M. Becker,Escalated to account manager
+CRM-10219,100219,06/13/2024,Website Form,Proposal Sent,10125.99,M. Becker,Escalated to account manager
+CRM-10219,100219,10/01/2024,Website Form,Qualified,16563.84,J. Novak,Requested product demo
+CRM-10219,100219,08/13/2024,Cold Call,Negotiation,,S. Iyer,Follow up next quarter
+CRM-10220,100220,12/08/2023,Trade Show,Lead,39494.41,R. Alsaadi,Follow up next quarter
+CRM-10220,100220,10/08/2024,Trade Show,Closed Lost,12633.68,S. Iyer,Follow up next quarter
+CRM-10220,100220,05/27/2024,Referral,Proposal Sent,24002.61,M. Becker,
+CRM-10220,100220,02/04/2023,Email Campaign,Lead,,J. Novak,
+CRM-10221,100221,01/07/2024,Referral,Qualified,,M. Becker,
+CRM-10222,100222,01/27/2025,Referral,Closed Won,,M. Becker,Requested product demo
+CRM-10222,100222,06/12/2025,Email Campaign,Closed Lost,3189.98,S. Iyer,
+CRM-10222,100222,11/27/2023,Cold Call,Closed Won,11332.28,M. Becker,Requested product demo
+CRM-10223,100223,01/08/2023,Partner,Negotiation,18125.3,S. Iyer,Interested in bulk pricing
+CRM-10223,100223,08/23/2024,Website Form,Qualified,14228.09,L. Fontaine,Escalated to account manager
+CRM-10224,100224,03/17/2023,Trade Show,Closed Won,,R. Alsaadi,Interested in bulk pricing
+CRM-10224,100224,11/08/2023,Email Campaign,Proposal Sent,,S. Iyer,
+CRM-10224,100224,03/14/2024,Partner,Lead,,S. Iyer,Interested in bulk pricing
+CRM-10225,100225,07/13/2024,Website Form,Qualified,11042.12,A. Torres,Interested in bulk pricing
+CRM-10225,100225,02/18/2023,Cold Call,Negotiation,27329.15,R. Alsaadi,
+CRM-10225,100225,04/12/2023,Trade Show,Qualified,,M. Becker,Escalated to account manager
+CRM-10226,100226,04/08/2025,Email Campaign,Proposal Sent,,A. Torres,Interested in bulk pricing
+CRM-10227,100227,10/17/2024,Referral,Lead,15040.38,L. Fontaine,Follow up next quarter
+CRM-10228,100228,09/16/2024,Partner,Proposal Sent,38917.07,A. Torres,Follow up next quarter
+CRM-10228,100228,10/03/2024,Email Campaign,Proposal Sent,,R. Alsaadi,
+CRM-10228,100228,09/21/2023,Cold Call,Lead,14601.68,L. Fontaine,Requested product demo
+CRM-10228,100228,02/27/2023,Cold Call,Closed Won,,S. Iyer,Interested in bulk pricing
+CRM-10229,100229,08/04/2023,Trade Show,Closed Won,,A. Torres,Requested product demo
+CRM-10229,100229,04/13/2025,Referral,Negotiation,30766.68,R. Alsaadi,Interested in bulk pricing
+CRM-10230,100230,08/24/2023,Partner,Closed Won,32158.56,A. Torres,
+CRM-10230,100230,11/13/2023,Partner,Closed Won,,J. Novak,Escalated to account manager
+CRM-10230,100230,10/12/2023,Referral,Closed Won,12689.81,S. Iyer,Follow up next quarter
+CRM-10231,100231,11/02/2024,Referral,Qualified,,M. Becker,
+CRM-10232,100232,01/29/2023,Email Campaign,Qualified,24675.59,M. Becker,Escalated to account manager
+CRM-10233,100233,09/12/2024,Referral,Closed Lost,8395.6,L. Fontaine,Interested in bulk pricing
+CRM-10233,100233,06/25/2024,Website Form,Proposal Sent,,M. Becker,
+CRM-10233,100233,05/30/2025,Cold Call,Qualified,15818.14,J. Novak,
+CRM-10234,100234,04/21/2023,Partner,Closed Lost,36400.45,J. Novak,
+CRM-10236,100236,02/24/2024,Cold Call,Closed Lost,10471.68,S. Iyer,Follow up next quarter
+CRM-10236,100236,09/26/2023,Partner,Negotiation,16266.54,S. Iyer,
+CRM-10236,100236,10/20/2024,Referral,Proposal Sent,,J. Novak,Interested in bulk pricing
+CRM-10236,100236,08/06/2024,Trade Show,Negotiation,,S. Iyer,Interested in bulk pricing
+CRM-10237,100237,04/01/2023,Referral,Lead,40148.15,M. Becker,Requested product demo
+CRM-10237,100237,11/30/2024,Email Campaign,Closed Won,,M. Becker,Escalated to account manager
+CRM-10237,100237,02/23/2023,Trade Show,Closed Lost,35201.76,J. Novak,Interested in bulk pricing
+CRM-10238,100238,11/01/2023,Partner,Lead,,M. Becker,Follow up next quarter
+CRM-10238,100238,05/17/2023,Referral,Qualified,16149.62,M. Becker,
+CRM-10239,100239,02/29/2024,Referral,Closed Lost,,L. Fontaine,
+CRM-10242,100242,07/26/2023,Partner,Closed Lost,6500.01,R. Alsaadi,Interested in bulk pricing
+CRM-10242,100242,08/11/2024,Cold Call,Closed Lost,1387.11,S. Iyer,Follow up next quarter
+CRM-10244,100244,05/20/2023,Email Campaign,Negotiation,10464.1,R. Alsaadi,Interested in bulk pricing
+CRM-10244,100244,10/10/2024,Partner,Closed Won,5500.16,S. Iyer,
+CRM-10244,100244,07/29/2025,Website Form,Proposal Sent,,M. Becker,
+CRM-10244,100244,03/16/2023,Referral,Closed Lost,12276.85,A. Torres,Follow up next quarter
+CRM-10245,100245,02/22/2024,Email Campaign,Proposal Sent,14994.18,A. Torres,
+CRM-10246,100246,07/15/2024,Referral,Closed Lost,44703.71,L. Fontaine,
+CRM-10246,100246,10/03/2023,Cold Call,Negotiation,19152.14,M. Becker,
+CRM-10246,100246,02/18/2025,Cold Call,Negotiation,,L. Fontaine,Follow up next quarter
+CRM-10247,100247,12/11/2024,Email Campaign,Closed Lost,11213.91,M. Becker,
+CRM-10247,100247,04/29/2023,Website Form,Closed Won,,L. Fontaine,Follow up next quarter
+CRM-10247,100247,02/20/2024,Partner,Closed Won,29256.95,R. Alsaadi,
+CRM-10248,100248,04/29/2024,Partner,Closed Lost,,R. Alsaadi,Requested product demo
+CRM-10249,100249,08/29/2023,Partner,Closed Lost,,S. Iyer,
+CRM-10249,100249,03/07/2023,Cold Call,Closed Won,29852.24,S. Iyer,Follow up next quarter
+CRM-10249,100249,10/05/2024,Email Campaign,Closed Lost,27757.04,S. Iyer,Requested product demo
+CRM-10249,100249,07/19/2025,Cold Call,Closed Lost,26732.35,R. Alsaadi,Interested in bulk pricing
+CRM-10251,100251,06/20/2024,Trade Show,Closed Won,16777.74,L. Fontaine,Interested in bulk pricing
+CRM-10251,100251,06/06/2023,Partner,Negotiation,42657.57,L. Fontaine,Follow up next quarter
+CRM-10251,100251,11/26/2023,Cold Call,Proposal Sent,,J. Novak,Follow up next quarter
+CRM-10252,100252,01/20/2024,Website Form,Proposal Sent,36242.98,R. Alsaadi,Requested product demo
+CRM-10252,100252,04/08/2024,Partner,Lead,13427.25,J. Novak,
+CRM-10252,100252,04/25/2023,Cold Call,Closed Lost,36023.53,R. Alsaadi,Interested in bulk pricing
+CRM-10253,100253,01/11/2024,Cold Call,Closed Won,28212.18,R. Alsaadi,Requested product demo
+CRM-10253,100253,03/31/2025,Cold Call,Proposal Sent,9437.95,R. Alsaadi,Requested product demo
+CRM-10254,100254,11/10/2023,Partner,Closed Won,14918.62,M. Becker,Requested product demo
+CRM-10254,100254,05/04/2025,Cold Call,Lead,22455.91,A. Torres,Interested in bulk pricing
+CRM-10255,100255,09/24/2024,Referral,Lead,,J. Novak,Requested product demo
+CRM-10255,100255,02/12/2023,Partner,Proposal Sent,,J. Novak,
+CRM-10255,100255,09/14/2024,Referral,Proposal Sent,38311.55,M. Becker,Escalated to account manager
+CRM-10256,100256,03/06/2023,Partner,Qualified,3649.7,J. Novak,
+CRM-10256,100256,02/07/2024,Email Campaign,Negotiation,40608.44,A. Torres,Follow up next quarter
+CRM-10256,100256,08/30/2024,Email Campaign,Negotiation,,L. Fontaine,
+CRM-10257,100257,06/30/2023,Website Form,Negotiation,6520.01,A. Torres,
+CRM-10257,100257,08/26/2023,Partner,Qualified,2306.16,L. Fontaine,Requested product demo
+CRM-10257,100257,07/21/2024,Referral,Negotiation,,A. Torres,Follow up next quarter
+CRM-10257,100257,08/15/2023,Website Form,Closed Won,,A. Torres,
+CRM-10258,100258,07/31/2024,Cold Call,Lead,,M. Becker,
+CRM-10258,100258,12/10/2023,Cold Call,Lead,33782.83,R. Alsaadi,Interested in bulk pricing
+CRM-10260,100260,11/25/2023,Referral,Qualified,768.17,R. Alsaadi,Requested product demo
+CRM-10260,100260,06/16/2024,Referral,Lead,11848.56,S. Iyer,Escalated to account manager
+CRM-10261,100261,11/28/2024,Website Form,Proposal Sent,39071.5,J. Novak,Escalated to account manager
+CRM-10261,100261,09/21/2023,Referral,Qualified,9734.03,L. Fontaine,Requested product demo
+CRM-10261,100261,04/20/2024,Partner,Negotiation,,M. Becker,Requested product demo
+CRM-10261,100261,03/31/2025,Referral,Qualified,31957.82,L. Fontaine,Follow up next quarter
+CRM-10262,100262,06/29/2024,Website Form,Negotiation,,S. Iyer,Follow up next quarter
+CRM-10263,100263,10/26/2023,Trade Show,Closed Lost,43805.29,R. Alsaadi,
+CRM-10263,100263,02/20/2024,Partner,Negotiation,9543.0,M. Becker,
+CRM-10263,100263,05/28/2025,Partner,Lead,38887.05,A. Torres,Escalated to account manager
+CRM-10263,100263,05/24/2024,Trade Show,Lead,,R. Alsaadi,
+CRM-10264,100264,08/15/2023,Partner,Closed Lost,13622.72,M. Becker,Escalated to account manager
+CRM-10264,100264,05/08/2025,Trade Show,Qualified,,L. Fontaine,Interested in bulk pricing
+CRM-10264,100264,06/12/2024,Website Form,Negotiation,35399.24,A. Torres,
+CRM-10264,100264,08/18/2023,Partner,Proposal Sent,,J. Novak,
+CRM-10265,100265,08/04/2025,Partner,Qualified,37707.65,S. Iyer,Interested in bulk pricing
+CRM-10267,100267,11/13/2023,Referral,Proposal Sent,10048.82,L. Fontaine,Interested in bulk pricing
+CRM-10267,100267,02/05/2024,Website Form,Proposal Sent,29014.85,M. Becker,
+CRM-10268,100268,07/22/2023,Cold Call,Qualified,,J. Novak,Requested product demo
+CRM-10269,100269,02/09/2023,Referral,Lead,9866.13,L. Fontaine,Escalated to account manager
+CRM-10270,100270,05/16/2024,Referral,Lead,,J. Novak,Follow up next quarter
+CRM-10270,100270,07/25/2023,Cold Call,Proposal Sent,,R. Alsaadi,Escalated to account manager
+CRM-10270,100270,07/07/2024,Website Form,Qualified,12567.25,M. Becker,Escalated to account manager
+CRM-10272,100272,01/02/2023,Referral,Qualified,,L. Fontaine,Requested product demo
+CRM-10273,100273,12/25/2023,Cold Call,Negotiation,33534.67,M. Becker,Follow up next quarter
+CRM-10273,100273,03/17/2025,Referral,Lead,,J. Novak,Follow up next quarter
+CRM-10273,100273,02/03/2025,Email Campaign,Lead,,R. Alsaadi,
+CRM-10274,100274,02/10/2023,Email Campaign,Closed Won,29283.09,M. Becker,
+CRM-10275,100275,03/20/2023,Referral,Closed Lost,7792.85,M. Becker,
+CRM-10275,100275,04/03/2023,Referral,Lead,,J. Novak,Requested product demo
+CRM-10275,100275,06/02/2023,Referral,Lead,11123.03,M. Becker,
+CRM-10276,100276,11/29/2023,Cold Call,Qualified,24328.31,R. Alsaadi,Requested product demo
+CRM-10277,100277,10/18/2023,Cold Call,Closed Won,6156.54,M. Becker,
+CRM-10277,100277,06/11/2025,Email Campaign,Closed Won,4727.25,A. Torres,Follow up next quarter
+CRM-10278,100278,12/06/2024,Partner,Qualified,8121.85,S. Iyer,Follow up next quarter
+CRM-10278,100278,03/10/2024,Cold Call,Closed Won,13492.12,A. Torres,Follow up next quarter
+CRM-10279,100279,08/28/2023,Trade Show,Closed Won,,R. Alsaadi,
+CRM-10279,100279,04/18/2025,Website Form,Qualified,15509.64,A. Torres,Follow up next quarter
+CRM-10280,100280,04/14/2025,Referral,Proposal Sent,34282.4,R. Alsaadi,Interested in bulk pricing
+CRM-10280,100280,01/12/2023,Referral,Negotiation,,A. Torres,Follow up next quarter
+CRM-10281,100281,01/21/2025,Email Campaign,Closed Lost,35995.83,M. Becker,Interested in bulk pricing
+CRM-10281,100281,07/22/2023,Trade Show,Closed Lost,43931.01,A. Torres,
+CRM-10282,100282,07/18/2025,Website Form,Closed Won,9357.23,L. Fontaine,Follow up next quarter
+CRM-10282,100282,05/16/2025,Referral,Negotiation,32426.27,S. Iyer,Escalated to account manager
+CRM-10282,100282,06/16/2023,Cold Call,Closed Lost,,J. Novak,Interested in bulk pricing
+CRM-10283,100283,07/15/2025,Website Form,Closed Lost,35588.05,L. Fontaine,Escalated to account manager
+CRM-10283,100283,06/18/2023,Cold Call,Negotiation,,R. Alsaadi,Requested product demo
+CRM-10283,100283,02/04/2025,Email Campaign,Closed Won,28647.11,A. Torres,Requested product demo
+CRM-10284,100284,09/03/2023,Trade Show,Closed Won,11030.57,J. Novak,Escalated to account manager
+CRM-10284,100284,07/18/2025,Partner,Closed Lost,30030.79,J. Novak,
+CRM-10285,100285,04/25/2025,Cold Call,Negotiation,,M. Becker,
+CRM-10285,100285,11/19/2024,Referral,Closed Lost,37715.23,S. Iyer,Follow up next quarter
+CRM-10285,100285,11/04/2023,Cold Call,Closed Won,5421.57,J. Novak,
+CRM-10286,100286,04/13/2024,Trade Show,Proposal Sent,4197.92,J. Novak,
+CRM-10286,100286,09/26/2024,Website Form,Proposal Sent,44664.51,M. Becker,
+CRM-10286,100286,06/29/2025,Cold Call,Negotiation,36417.35,A. Torres,Interested in bulk pricing
+CRM-10287,100287,01/20/2024,Trade Show,Negotiation,43117.96,S. Iyer,Interested in bulk pricing
+CRM-10288,100288,11/12/2023,Cold Call,Proposal Sent,,R. Alsaadi,Escalated to account manager
+CRM-10288,100288,07/13/2023,Trade Show,Negotiation,515.69,M. Becker,Follow up next quarter
+CRM-10288,100288,09/09/2023,Cold Call,Closed Won,,S. Iyer,
+CRM-10288,100288,12/27/2023,Partner,Lead,,L. Fontaine,Escalated to account manager
+CRM-10289,100289,08/08/2025,Referral,Closed Lost,23385.26,S. Iyer,
+CRM-10289,100289,09/30/2023,Referral,Proposal Sent,32063.16,L. Fontaine,
+CRM-10291,100291,07/17/2025,Partner,Negotiation,31275.42,A. Torres,Follow up next quarter
+CRM-10294,100294,04/03/2024,Referral,Closed Won,,L. Fontaine,Escalated to account manager
+CRM-10294,100294,02/06/2025,Cold Call,Lead,,J. Novak,Interested in bulk pricing
+CRM-10294,100294,01/08/2023,Referral,Qualified,41351.04,R. Alsaadi,Follow up next quarter
+CRM-10294,100294,02/06/2024,Trade Show,Closed Lost,44205.54,L. Fontaine,Interested in bulk pricing
+CRM-10295,100295,03/06/2024,Email Campaign,Negotiation,36318.21,L. Fontaine,
+CRM-10296,100296,12/08/2024,Referral,Proposal Sent,26094.76,A. Torres,Escalated to account manager
+CRM-10296,100296,12/22/2023,Trade Show,Qualified,39544.02,M. Becker,Requested product demo
+CRM-10296,100296,01/26/2025,Email Campaign,Qualified,40887.68,R. Alsaadi,Requested product demo
+CRM-10298,100298,12/11/2024,Trade Show,Proposal Sent,42495.65,M. Becker,Escalated to account manager
+CRM-10298,100298,11/25/2023,Cold Call,Negotiation,12079.35,J. Novak,Requested product demo
+CRM-10298,100298,01/30/2024,Cold Call,Proposal Sent,41698.15,R. Alsaadi,
+CRM-10299,100299,10/14/2024,Trade Show,Proposal Sent,12911.23,R. Alsaadi,
+CRM-10299,100299,11/08/2024,Email Campaign,Closed Lost,3902.58,J. Novak,Requested product demo
+CRM-10299,100299,01/04/2025,Cold Call,Closed Won,,L. Fontaine,Follow up next quarter
+CRM-10299,100299,09/23/2023,Cold Call,Lead,37285.76,R. Alsaadi,Requested product demo
+CRM-10300,100300,09/29/2023,Trade Show,Lead,,A. Torres,Escalated to account manager
+CRM-10300,100300,11/25/2024,Cold Call,Closed Lost,14159.16,L. Fontaine,Interested in bulk pricing
+CRM-10300,100300,01/10/2025,Partner,Closed Lost,34970.14,J. Novak,
+CRM-10301,100301,02/06/2024,Cold Call,Proposal Sent,8765.24,M. Becker,Escalated to account manager
+CRM-10301,100301,01/23/2025,Email Campaign,Negotiation,40617.34,M. Becker,Interested in bulk pricing
+CRM-10301,100301,12/13/2023,Partner,Lead,,A. Torres,Escalated to account manager
+CRM-10301,100301,01/04/2023,Email Campaign,Closed Lost,19748.63,M. Becker,Escalated to account manager
+CRM-10302,100302,06/04/2023,Trade Show,Closed Lost,,M. Becker,Escalated to account manager
+CRM-10302,100302,05/08/2023,Referral,Lead,,L. Fontaine,
+CRM-10304,100304,09/19/2024,Referral,Closed Lost,27349.2,R. Alsaadi,Requested product demo
+CRM-10304,100304,09/14/2024,Trade Show,Qualified,16508.51,R. Alsaadi,Follow up next quarter
+CRM-10304,100304,01/04/2024,Website Form,Closed Lost,5921.81,S. Iyer,Interested in bulk pricing
+CRM-10304,100304,01/04/2023,Cold Call,Closed Lost,,J. Novak,Requested product demo
+CRM-10305,100305,08/27/2024,Email Campaign,Closed Won,,A. Torres,Escalated to account manager
+CRM-10305,100305,04/27/2025,Cold Call,Lead,13589.65,S. Iyer,Requested product demo
+CRM-10305,100305,06/27/2024,Email Campaign,Qualified,35809.34,M. Becker,Requested product demo
+CRM-10305,100305,05/09/2025,Email Campaign,Closed Won,,M. Becker,Interested in bulk pricing
+CRM-10306,100306,03/10/2024,Referral,Lead,,S. Iyer,
+CRM-10306,100306,04/02/2023,Email Campaign,Lead,23287.85,R. Alsaadi,
+CRM-10306,100306,08/20/2023,Partner,Lead,,R. Alsaadi,Requested product demo
+CRM-10307,100307,03/15/2023,Partner,Negotiation,19694.13,L. Fontaine,
+CRM-10307,100307,09/24/2024,Cold Call,Qualified,8951.16,J. Novak,Interested in bulk pricing
+CRM-10307,100307,10/17/2023,Trade Show,Lead,,R. Alsaadi,Follow up next quarter
+CRM-10308,100308,03/20/2025,Partner,Closed Lost,12319.51,R. Alsaadi,
+CRM-10308,100308,05/08/2025,Referral,Closed Lost,,A. Torres,
+CRM-10309,100309,03/06/2023,Referral,Qualified,37678.09,L. Fontaine,
+CRM-10310,100310,07/25/2024,Referral,Closed Lost,28634.16,S. Iyer,Requested product demo
+CRM-10310,100310,04/18/2023,Website Form,Closed Lost,16309.1,A. Torres,
+CRM-10310,100310,04/10/2024,Website Form,Proposal Sent,7347.46,J. Novak,
+CRM-10313,100313,07/07/2025,Trade Show,Lead,11680.09,J. Novak,Interested in bulk pricing
+CRM-10313,100313,12/29/2023,Referral,Closed Lost,40944.76,L. Fontaine,Requested product demo
+CRM-10313,100313,04/14/2025,Email Campaign,Negotiation,,L. Fontaine,
+CRM-10313,100313,06/14/2023,Cold Call,Qualified,5445.24,L. Fontaine,Escalated to account manager
+CRM-10314,100314,01/10/2023,Website Form,Negotiation,,M. Becker,Escalated to account manager
+CRM-10315,100315,05/29/2025,Referral,Proposal Sent,39896.46,J. Novak,
+CRM-10317,100317,07/16/2025,Referral,Negotiation,,A. Torres,Escalated to account manager
+CRM-10317,100317,06/17/2025,Trade Show,Qualified,25956.54,L. Fontaine,
+CRM-10318,100318,02/18/2025,Website Form,Closed Won,,A. Torres,
+CRM-10318,100318,06/23/2023,Cold Call,Closed Lost,32261.32,M. Becker,
+CRM-10318,100318,10/27/2024,Cold Call,Closed Lost,,R. Alsaadi,Interested in bulk pricing
+CRM-10318,100318,05/02/2023,Cold Call,Closed Won,31638.22,M. Becker,Follow up next quarter
+CRM-10319,100319,10/11/2024,Partner,Closed Lost,11296.68,M. Becker,Follow up next quarter
+CRM-10319,100319,02/08/2023,Cold Call,Lead,42381.97,M. Becker,
+CRM-10320,100320,09/27/2023,Website Form,Qualified,21808.68,A. Torres,
+CRM-10320,100320,04/09/2023,Trade Show,Qualified,,M. Becker,Escalated to account manager
+CRM-10320,100320,06/08/2024,Referral,Lead,43077.57,J. Novak,Follow up next quarter
+CRM-10320,100320,03/15/2023,Website Form,Closed Won,4310.03,R. Alsaadi,Escalated to account manager
+CRM-10321,100321,12/23/2024,Website Form,Closed Lost,13447.95,J. Novak,
+CRM-10322,100322,01/25/2023,Trade Show,Closed Won,,J. Novak,Interested in bulk pricing
+CRM-10322,100322,05/06/2023,Partner,Closed Lost,,L. Fontaine,
+CRM-10324,100324,07/13/2024,Email Campaign,Proposal Sent,4408.95,M. Becker,Follow up next quarter
+CRM-10325,100325,11/06/2023,Referral,Proposal Sent,27486.01,S. Iyer,Interested in bulk pricing
+CRM-10325,100325,01/08/2023,Website Form,Lead,30888.02,R. Alsaadi,Interested in bulk pricing
+CRM-10325,100325,06/16/2024,Cold Call,Negotiation,,R. Alsaadi,Escalated to account manager
+CRM-10326,100326,07/23/2025,Website Form,Lead,,A. Torres,
+CRM-10327,100327,03/31/2025,Website Form,Qualified,13554.8,S. Iyer,
+CRM-10327,100327,05/18/2023,Referral,Proposal Sent,,A. Torres,Requested product demo
+CRM-10327,100327,01/27/2024,Website Form,Qualified,44148.91,L. Fontaine,
+CRM-10327,100327,04/29/2024,Email Campaign,Proposal Sent,11613.76,J. Novak,Escalated to account manager
+CRM-10328,100328,07/11/2024,Referral,Proposal Sent,34809.67,M. Becker,Requested product demo
+CRM-10328,100328,03/24/2025,Website Form,Closed Won,2074.55,S. Iyer,
+CRM-10329,100329,03/07/2023,Email Campaign,Lead,,M. Becker,Interested in bulk pricing
+CRM-10329,100329,06/27/2024,Website Form,Closed Lost,11400.56,J. Novak,Escalated to account manager
+CRM-10329,100329,12/07/2024,Partner,Lead,10203.67,A. Torres,
+CRM-10330,100330,06/30/2023,Email Campaign,Negotiation,7906.28,L. Fontaine,Requested product demo
+CRM-10331,100331,12/16/2023,Referral,Lead,39047.76,L. Fontaine,Requested product demo
+CRM-10331,100331,09/25/2024,Partner,Closed Lost,,M. Becker,
+CRM-10332,100332,12/12/2024,Cold Call,Proposal Sent,32967.12,R. Alsaadi,Follow up next quarter
+CRM-10333,100333,05/26/2023,Email Campaign,Lead,,L. Fontaine,Escalated to account manager
+CRM-10334,100334,07/31/2025,Cold Call,Qualified,,S. Iyer,Requested product demo
+CRM-10334,100334,02/09/2024,Cold Call,Closed Lost,20299.29,L. Fontaine,Follow up next quarter
+CRM-10334,100334,05/31/2025,Cold Call,Proposal Sent,9669.3,J. Novak,Interested in bulk pricing
+CRM-10335,100335,04/02/2025,Referral,Closed Lost,28307.52,M. Becker,Follow up next quarter
+CRM-10335,100335,07/15/2025,Website Form,Qualified,,L. Fontaine,Escalated to account manager
+CRM-10336,100336,07/04/2023,Website Form,Qualified,37740.64,A. Torres,
+CRM-10336,100336,09/18/2023,Partner,Lead,10435.02,A. Torres,Requested product demo
+CRM-10336,100336,01/16/2023,Referral,Qualified,,S. Iyer,Requested product demo
+CRM-10337,100337,05/22/2023,Referral,Closed Lost,16797.24,R. Alsaadi,
+CRM-10337,100337,04/25/2023,Trade Show,Qualified,17444.4,A. Torres,Interested in bulk pricing
+CRM-10338,100338,02/19/2025,Cold Call,Proposal Sent,40232.78,S. Iyer,Follow up next quarter
+CRM-10338,100338,02/21/2023,Website Form,Closed Lost,16935.96,S. Iyer,Follow up next quarter
+CRM-10339,100339,04/29/2023,Website Form,Negotiation,22400.98,J. Novak,Follow up next quarter
+CRM-10339,100339,05/11/2024,Cold Call,Qualified,,J. Novak,
+CRM-10339,100339,03/04/2023,Website Form,Qualified,16570.79,J. Novak,Interested in bulk pricing
+CRM-10339,100339,12/13/2023,Email Campaign,Lead,10397.02,L. Fontaine,Interested in bulk pricing
+CRM-10340,100340,04/23/2023,Website Form,Negotiation,11168.31,M. Becker,Escalated to account manager
+CRM-10340,100340,06/04/2025,Referral,Qualified,21742.06,J. Novak,
+CRM-10340,100340,03/14/2025,Partner,Qualified,20659.14,S. Iyer,Follow up next quarter
+CRM-10340,100340,07/30/2023,Referral,Closed Lost,,A. Torres,Follow up next quarter
+CRM-10341,100341,05/08/2024,Referral,Qualified,28425.88,R. Alsaadi,Follow up next quarter
+CRM-10341,100341,10/21/2024,Cold Call,Closed Lost,,R. Alsaadi,
+CRM-10341,100341,08/28/2023,Cold Call,Closed Lost,29475.56,M. Becker,
+CRM-10341,100341,04/02/2025,Referral,Closed Lost,38660.54,L. Fontaine,
+CRM-10342,100342,01/17/2023,Email Campaign,Negotiation,,A. Torres,
+CRM-10342,100342,08/11/2023,Website Form,Proposal Sent,6751.57,M. Becker,Requested product demo
+CRM-10343,100343,03/09/2023,Cold Call,Lead,1061.17,J. Novak,Interested in bulk pricing
+CRM-10343,100343,03/09/2023,Cold Call,Proposal Sent,42699.91,J. Novak,
+CRM-10345,100345,07/17/2023,Cold Call,Qualified,35403.25,S. Iyer,Interested in bulk pricing
+CRM-10345,100345,02/12/2025,Referral,Lead,15770.82,L. Fontaine,
+CRM-10346,100346,02/27/2025,Trade Show,Qualified,,A. Torres,Interested in bulk pricing
+CRM-10346,100346,09/14/2024,Referral,Closed Won,25503.4,L. Fontaine,
+CRM-10346,100346,05/21/2023,Referral,Qualified,12688.15,J. Novak,Interested in bulk pricing
+CRM-10349,100349,06/26/2025,Website Form,Qualified,7953.82,R. Alsaadi,
+CRM-10349,100349,03/19/2025,Cold Call,Proposal Sent,,L. Fontaine,Interested in bulk pricing
+CRM-10349,100349,05/30/2025,Trade Show,Closed Lost,42419.72,J. Novak,Follow up next quarter
+CRM-10350,100350,01/18/2023,Referral,Lead,43526.76,M. Becker,
+CRM-10351,100351,05/19/2025,Referral,Closed Lost,23319.72,A. Torres,
+CRM-10351,100351,09/07/2023,Cold Call,Closed Lost,30751.8,S. Iyer,Escalated to account manager
+CRM-10351,100351,07/25/2024,Trade Show,Negotiation,40440.64,R. Alsaadi,
+CRM-10351,100351,07/05/2023,Partner,Proposal Sent,18835.83,R. Alsaadi,Requested product demo
+CRM-10352,100352,12/18/2024,Partner,Lead,21489.84,L. Fontaine,Requested product demo
+CRM-10353,100353,03/31/2024,Cold Call,Proposal Sent,32055.97,L. Fontaine,Interested in bulk pricing
+CRM-10354,100354,03/15/2025,Trade Show,Negotiation,43707.91,R. Alsaadi,
+CRM-10354,100354,02/15/2024,Trade Show,Closed Lost,33219.41,S. Iyer,
+CRM-10354,100354,11/10/2024,Cold Call,Proposal Sent,10404.34,M. Becker,Requested product demo
+CRM-10355,100355,06/24/2025,Cold Call,Closed Won,3961.83,R. Alsaadi,
+CRM-10355,100355,12/07/2023,Email Campaign,Closed Won,31847.38,J. Novak,Requested product demo
+CRM-10356,100356,12/10/2024,Website Form,Closed Lost,7661.75,S. Iyer,Follow up next quarter
+CRM-10356,100356,10/06/2024,Referral,Closed Won,28739.11,L. Fontaine,Escalated to account manager
+CRM-10356,100356,02/26/2025,Trade Show,Proposal Sent,,S. Iyer,
+CRM-10356,100356,09/19/2023,Trade Show,Lead,38309.58,R. Alsaadi,Follow up next quarter
+CRM-10357,100357,09/01/2024,Email Campaign,Negotiation,,S. Iyer,Follow up next quarter
+CRM-10358,100358,05/07/2025,Trade Show,Lead,675.13,M. Becker,Interested in bulk pricing
+CRM-10359,100359,01/20/2023,Website Form,Lead,4437.84,M. Becker,Interested in bulk pricing
+CRM-10359,100359,04/26/2024,Referral,Lead,14747.09,J. Novak,
+CRM-10360,100360,12/08/2023,Website Form,Lead,12317.29,A. Torres,Escalated to account manager
+CRM-10360,100360,02/23/2023,Partner,Proposal Sent,39130.87,S. Iyer,Requested product demo
+CRM-10360,100360,05/28/2024,Cold Call,Qualified,41839.19,R. Alsaadi,Follow up next quarter
+CRM-10361,100361,01/30/2024,Referral,Closed Lost,14356.39,A. Torres,
+CRM-10361,100361,04/07/2023,Website Form,Closed Won,35828.56,J. Novak,
+CRM-10361,100361,03/21/2025,Trade Show,Closed Won,30023.74,R. Alsaadi,
+CRM-10361,100361,05/22/2023,Website Form,Qualified,,M. Becker,Follow up next quarter
+CRM-10362,100362,09/04/2023,Referral,Closed Won,24225.27,L. Fontaine,Follow up next quarter
+CRM-10362,100362,02/01/2023,Trade Show,Closed Lost,23319.29,M. Becker,
+CRM-10362,100362,01/05/2025,Partner,Negotiation,40631.17,M. Becker,Requested product demo
+CRM-10362,100362,11/09/2024,Referral,Qualified,10570.86,S. Iyer,
+CRM-10363,100363,02/11/2024,Referral,Closed Won,,A. Torres,Escalated to account manager
+CRM-10363,100363,11/20/2023,Website Form,Proposal Sent,23361.5,M. Becker,Interested in bulk pricing
+CRM-10363,100363,10/06/2024,Trade Show,Negotiation,14765.81,R. Alsaadi,
+CRM-10364,100364,12/03/2024,Partner,Negotiation,35006.55,A. Torres,
+CRM-10364,100364,03/13/2023,Email Campaign,Negotiation,3468.6,L. Fontaine,Escalated to account manager
+CRM-10364,100364,08/16/2023,Cold Call,Proposal Sent,,L. Fontaine,
+CRM-10365,100365,07/01/2024,Cold Call,Closed Lost,,R. Alsaadi,Follow up next quarter
+CRM-10365,100365,04/18/2023,Cold Call,Lead,12897.29,A. Torres,Escalated to account manager
+CRM-10365,100365,05/13/2023,Website Form,Negotiation,2063.05,L. Fontaine,Follow up next quarter
+CRM-10367,100367,03/23/2024,Email Campaign,Lead,31536.38,L. Fontaine,
+CRM-10367,100367,02/22/2023,Website Form,Proposal Sent,,L. Fontaine,Interested in bulk pricing
+CRM-10367,100367,06/26/2024,Website Form,Closed Lost,7797.23,R. Alsaadi,Escalated to account manager
+CRM-10368,100368,09/03/2023,Trade Show,Negotiation,,J. Novak,
+CRM-10368,100368,12/13/2023,Referral,Lead,,J. Novak,Escalated to account manager
+CRM-10369,100369,01/28/2025,Partner,Negotiation,43059.69,R. Alsaadi,Requested product demo
+CRM-10369,100369,02/15/2025,Cold Call,Negotiation,,L. Fontaine,Interested in bulk pricing
+CRM-10369,100369,02/05/2025,Trade Show,Negotiation,36696.67,S. Iyer,Interested in bulk pricing
+CRM-10370,100370,04/13/2025,Partner,Qualified,,R. Alsaadi,Requested product demo
+CRM-10370,100370,11/17/2023,Trade Show,Closed Lost,,S. Iyer,
+CRM-10370,100370,07/12/2023,Partner,Negotiation,505.27,M. Becker,Escalated to account manager
+CRM-10370,100370,12/19/2023,Website Form,Proposal Sent,40523.25,S. Iyer,Interested in bulk pricing
+CRM-10371,100371,01/10/2024,Referral,Proposal Sent,18051.32,S. Iyer,Follow up next quarter
+CRM-10371,100371,08/21/2023,Website Form,Closed Lost,28793.6,R. Alsaadi,Interested in bulk pricing
+CRM-10371,100371,04/16/2025,Partner,Lead,,L. Fontaine,Interested in bulk pricing
+CRM-10372,100372,09/17/2023,Email Campaign,Closed Lost,19946.2,S. Iyer,Interested in bulk pricing
+CRM-10372,100372,09/03/2023,Email Campaign,Closed Lost,37017.15,S. Iyer,Interested in bulk pricing
+CRM-10372,100372,05/18/2025,Referral,Qualified,,L. Fontaine,
+CRM-10373,100373,03/23/2025,Email Campaign,Negotiation,,J. Novak,
+CRM-10374,100374,01/16/2025,Referral,Proposal Sent,4967.69,S. Iyer,Follow up next quarter
+CRM-10374,100374,07/13/2025,Website Form,Qualified,27870.13,J. Novak,
+CRM-10375,100375,10/17/2024,Cold Call,Proposal Sent,,J. Novak,Requested product demo
+CRM-10375,100375,10/15/2024,Partner,Closed Won,40535.07,L. Fontaine,Requested product demo
+CRM-10375,100375,01/26/2025,Referral,Closed Won,,R. Alsaadi,Escalated to account manager
+CRM-10375,100375,04/29/2025,Email Campaign,Lead,19030.41,L. Fontaine,Interested in bulk pricing
+CRM-10376,100376,07/09/2024,Referral,Closed Lost,6056.16,R. Alsaadi,Follow up next quarter
+CRM-10376,100376,04/17/2024,Email Campaign,Closed Won,32427.69,J. Novak,Follow up next quarter
+CRM-10376,100376,07/08/2023,Email Campaign,Proposal Sent,,L. Fontaine,Requested product demo
+CRM-10377,100377,08/13/2023,Referral,Closed Lost,17436.33,L. Fontaine,Follow up next quarter
+CRM-10379,100379,12/03/2023,Email Campaign,Closed Lost,,J. Novak,Escalated to account manager
+CRM-10379,100379,02/09/2025,Email Campaign,Lead,6874.83,J. Novak,Escalated to account manager
+CRM-10379,100379,07/10/2025,Trade Show,Qualified,29392.16,A. Torres,Escalated to account manager
+CRM-10380,100380,08/01/2023,Email Campaign,Lead,,L. Fontaine,
+CRM-10382,100382,07/27/2024,Trade Show,Qualified,20002.8,A. Torres,
+CRM-10382,100382,05/20/2023,Email Campaign,Closed Lost,12782.54,J. Novak,Interested in bulk pricing
+CRM-10383,100383,02/25/2023,Website Form,Lead,,L. Fontaine,Interested in bulk pricing
+CRM-10383,100383,02/05/2025,Trade Show,Closed Won,23492.25,M. Becker,Interested in bulk pricing
+CRM-10383,100383,09/09/2024,Trade Show,Qualified,,L. Fontaine,
+CRM-10383,100383,04/23/2023,Partner,Negotiation,,L. Fontaine,Interested in bulk pricing
+CRM-10384,100384,08/05/2025,Email Campaign,Lead,577.13,A. Torres,Follow up next quarter
+CRM-10384,100384,07/08/2025,Email Campaign,Closed Lost,14737.07,M. Becker,
+CRM-10384,100384,08/10/2023,Email Campaign,Proposal Sent,32614.43,M. Becker,Interested in bulk pricing
+CRM-10384,100384,06/15/2023,Cold Call,Proposal Sent,13991.87,M. Becker,
+CRM-10385,100385,05/26/2023,Trade Show,Closed Won,22952.96,M. Becker,
+CRM-10386,100386,02/26/2025,Email Campaign,Negotiation,12830.54,R. Alsaadi,Interested in bulk pricing
+CRM-10386,100386,04/28/2024,Email Campaign,Closed Won,8028.97,A. Torres,Requested product demo
+CRM-10386,100386,12/19/2024,Cold Call,Lead,16257.09,J. Novak,Requested product demo
+CRM-10386,100386,12/27/2023,Partner,Closed Lost,,L. Fontaine,Interested in bulk pricing
+CRM-10387,100387,02/12/2023,Partner,Negotiation,28532.92,L. Fontaine,
+CRM-10389,100389,07/21/2024,Partner,Closed Lost,,A. Torres,
+CRM-10389,100389,05/29/2023,Partner,Proposal Sent,18245.96,S. Iyer,Escalated to account manager
+CRM-10390,100390,12/15/2023,Trade Show,Closed Won,29464.81,S. Iyer,Follow up next quarter
+CRM-10390,100390,05/20/2023,Website Form,Closed Won,21843.12,J. Novak,Requested product demo
+CRM-10391,100391,12/25/2023,Email Campaign,Closed Won,,S. Iyer,
+CRM-10393,100393,02/01/2024,Email Campaign,Closed Won,38640.89,A. Torres,Requested product demo
+CRM-10393,100393,03/30/2025,Cold Call,Lead,41127.31,R. Alsaadi,Follow up next quarter
+CRM-10393,100393,10/10/2023,Referral,Proposal Sent,,M. Becker,
+CRM-10394,100394,07/17/2023,Trade Show,Lead,,M. Becker,Interested in bulk pricing
+CRM-10395,100395,02/28/2023,Cold Call,Proposal Sent,43718.44,A. Torres,Interested in bulk pricing
+CRM-10395,100395,07/18/2024,Email Campaign,Lead,,M. Becker,
+CRM-10396,100396,02/05/2025,Cold Call,Closed Lost,4646.0,L. Fontaine,Interested in bulk pricing
+CRM-10397,100397,02/09/2023,Website Form,Lead,2236.04,S. Iyer,
+CRM-10397,100397,12/12/2024,Partner,Qualified,7710.3,M. Becker,Interested in bulk pricing
+CRM-10397,100397,09/15/2024,Referral,Closed Lost,,M. Becker,Requested product demo
+CRM-10398,100398,11/30/2023,Cold Call,Negotiation,10852.71,A. Torres,
+CRM-10398,100398,12/23/2024,Trade Show,Qualified,7274.79,S. Iyer,
+CRM-10398,100398,01/24/2025,Partner,Lead,28188.15,A. Torres,
+CRM-10398,100398,07/14/2024,Email Campaign,Lead,39721.18,R. Alsaadi,
+CRM-10399,100399,06/07/2024,Trade Show,Lead,,R. Alsaadi,Escalated to account manager
+CRM-10399,100399,05/26/2023,Cold Call,Qualified,7469.78,L. Fontaine,Follow up next quarter
+CRM-10399,100399,05/27/2024,Partner,Closed Won,,S. Iyer,
+CRM-10399,100399,12/23/2024,Partner,Qualified,32913.03,J. Novak,Requested product demo
+CRM-10403,100403,07/05/2025,Cold Call,Qualified,40718.28,L. Fontaine,Escalated to account manager
+CRM-10403,100403,04/20/2025,Website Form,Closed Won,14663.17,R. Alsaadi,Requested product demo
+CRM-10403,100403,03/31/2025,Email Campaign,Proposal Sent,38666.38,J. Novak,Requested product demo
+CRM-10406,100406,06/02/2023,Cold Call,Lead,40870.96,R. Alsaadi,Escalated to account manager
+CRM-10407,100407,03/31/2023,Email Campaign,Qualified,12810.3,A. Torres,Escalated to account manager
+CRM-10409,100409,03/25/2023,Partner,Negotiation,4842.18,J. Novak,
+CRM-10409,100409,11/03/2023,Trade Show,Lead,12866.55,S. Iyer,Interested in bulk pricing
+CRM-10409,100409,07/31/2025,Email Campaign,Closed Won,,J. Novak,Escalated to account manager
+CRM-10410,100410,04/12/2024,Partner,Proposal Sent,42775.05,J. Novak,Follow up next quarter
+CRM-10410,100410,02/17/2023,Partner,Qualified,,S. Iyer,Follow up next quarter
+CRM-10410,100410,09/08/2024,Email Campaign,Closed Lost,,M. Becker,Requested product demo
+CRM-10411,100411,05/28/2025,Trade Show,Proposal Sent,,A. Torres,
+CRM-10411,100411,05/04/2024,Website Form,Lead,35703.15,A. Torres,Interested in bulk pricing
+CRM-10411,100411,04/20/2024,Email Campaign,Negotiation,,A. Torres,
+CRM-10411,100411,10/25/2023,Referral,Closed Won,6579.91,A. Torres,
+CRM-10412,100412,12/11/2023,Trade Show,Qualified,,M. Becker,
+CRM-10412,100412,05/28/2025,Trade Show,Proposal Sent,3211.34,M. Becker,Escalated to account manager
+CRM-10412,100412,11/06/2023,Website Form,Closed Lost,28296.37,J. Novak,Interested in bulk pricing
+CRM-10413,100413,04/04/2025,Referral,Closed Lost,17567.47,L. Fontaine,
+CRM-10413,100413,05/07/2024,Email Campaign,Qualified,,M. Becker,Escalated to account manager
+CRM-10413,100413,12/01/2024,Website Form,Closed Won,40080.02,M. Becker,
+CRM-10413,100413,04/25/2024,Cold Call,Proposal Sent,4901.55,J. Novak,Escalated to account manager
+CRM-10414,100414,06/26/2025,Website Form,Proposal Sent,5494.54,M. Becker,
+CRM-10414,100414,08/19/2024,Referral,Proposal Sent,24862.93,S. Iyer,Follow up next quarter
+CRM-10414,100414,11/22/2023,Trade Show,Negotiation,13148.47,L. Fontaine,Requested product demo
+CRM-10415,100415,05/07/2024,Partner,Qualified,38884.18,L. Fontaine,Interested in bulk pricing
+CRM-10415,100415,01/04/2024,Trade Show,Closed Won,13541.83,L. Fontaine,Interested in bulk pricing
+CRM-10415,100415,12/27/2024,Email Campaign,Lead,9828.8,A. Torres,Interested in bulk pricing
+CRM-10416,100416,02/10/2025,Trade Show,Closed Lost,13258.0,A. Torres,Interested in bulk pricing
+CRM-10417,100417,09/30/2023,Website Form,Negotiation,12981.82,R. Alsaadi,
+CRM-10418,100418,12/25/2023,Partner,Closed Won,8542.72,R. Alsaadi,Interested in bulk pricing
+CRM-10418,100418,07/03/2023,Trade Show,Lead,5912.37,R. Alsaadi,
+CRM-10418,100418,06/11/2024,Referral,Closed Lost,,J. Novak,
+CRM-10418,100418,01/28/2023,Website Form,Closed Won,,J. Novak,Follow up next quarter
+CRM-10419,100419,06/10/2024,Trade Show,Negotiation,29951.14,A. Torres,Follow up next quarter
+CRM-10419,100419,03/13/2024,Email Campaign,Closed Won,7670.06,L. Fontaine,Requested product demo
+CRM-10419,100419,07/18/2024,Trade Show,Proposal Sent,,S. Iyer,Requested product demo
+CRM-10420,100420,06/11/2023,Trade Show,Qualified,35959.92,A. Torres,Interested in bulk pricing
+CRM-10420,100420,11/13/2023,Email Campaign,Closed Won,25440.66,J. Novak,
+CRM-10421,100421,01/14/2025,Website Form,Qualified,11035.61,A. Torres,Interested in bulk pricing
+CRM-10423,100423,05/04/2025,Cold Call,Closed Won,15430.63,A. Torres,Interested in bulk pricing
+CRM-10426,100426,08/03/2025,Website Form,Closed Won,,M. Becker,Follow up next quarter
+CRM-10426,100426,09/24/2023,Website Form,Proposal Sent,,S. Iyer,
+CRM-10427,100427,03/17/2023,Email Campaign,Negotiation,7384.06,S. Iyer,
+CRM-10427,100427,11/29/2023,Website Form,Closed Lost,41812.6,R. Alsaadi,Follow up next quarter
+CRM-10427,100427,05/24/2024,Website Form,Closed Lost,7468.01,L. Fontaine,Follow up next quarter
+CRM-10428,100428,12/10/2023,Website Form,Lead,33790.35,M. Becker,Escalated to account manager
+CRM-10429,100429,11/16/2024,Trade Show,Negotiation,20697.01,M. Becker,
+CRM-10429,100429,01/04/2023,Partner,Qualified,4993.27,J. Novak,Follow up next quarter
+CRM-10430,100430,01/09/2024,Referral,Qualified,30344.57,M. Becker,Follow up next quarter
+CRM-10430,100430,02/15/2024,Cold Call,Closed Lost,,A. Torres,Interested in bulk pricing
+CRM-10430,100430,03/28/2023,Website Form,Lead,44582.02,L. Fontaine,Follow up next quarter
+CRM-10431,100431,09/17/2023,Trade Show,Lead,22554.64,J. Novak,Requested product demo
+CRM-10431,100431,03/06/2023,Email Campaign,Negotiation,3486.5,J. Novak,Interested in bulk pricing
+CRM-10431,100431,11/06/2024,Partner,Lead,26227.29,L. Fontaine,Follow up next quarter
+CRM-10431,100431,03/19/2025,Partner,Lead,14830.77,A. Torres,Interested in bulk pricing
+CRM-10432,100432,12/23/2023,Trade Show,Closed Lost,,J. Novak,
+CRM-10432,100432,04/27/2025,Referral,Qualified,,J. Novak,Interested in bulk pricing
+CRM-10432,100432,01/04/2023,Trade Show,Lead,19664.62,M. Becker,
+CRM-10434,100434,01/04/2025,Website Form,Lead,,A. Torres,
+CRM-10434,100434,08/15/2023,Website Form,Qualified,16236.56,S. Iyer,Escalated to account manager
+CRM-10434,100434,11/22/2023,Partner,Closed Won,,R. Alsaadi,
+CRM-10436,100436,11/15/2023,Email Campaign,Qualified,15513.82,S. Iyer,Requested product demo
+CRM-10436,100436,06/06/2024,Email Campaign,Closed Won,,R. Alsaadi,Requested product demo
+CRM-10437,100437,05/30/2024,Website Form,Negotiation,27101.83,A. Torres,Escalated to account manager
+CRM-10437,100437,10/28/2023,Referral,Lead,,L. Fontaine,
+CRM-10438,100438,09/12/2023,Partner,Closed Won,24709.85,S. Iyer,
+CRM-10438,100438,04/29/2025,Partner,Lead,,J. Novak,Requested product demo
+CRM-10438,100438,01/18/2025,Partner,Qualified,,S. Iyer,
+CRM-10438,100438,11/10/2023,Cold Call,Proposal Sent,16536.82,L. Fontaine,Interested in bulk pricing
+CRM-10439,100439,11/01/2024,Partner,Closed Lost,16806.98,A. Torres,Requested product demo
+CRM-10439,100439,07/15/2024,Website Form,Proposal Sent,1940.14,R. Alsaadi,Escalated to account manager
+CRM-10439,100439,06/30/2025,Partner,Proposal Sent,,M. Becker,Requested product demo
+CRM-10439,100439,12/12/2023,Cold Call,Lead,,L. Fontaine,
+CRM-10440,100440,01/14/2024,Trade Show,Proposal Sent,,A. Torres,
+CRM-10441,100441,05/19/2025,Cold Call,Negotiation,7414.65,M. Becker,
+CRM-10441,100441,07/07/2023,Partner,Qualified,3199.66,L. Fontaine,Interested in bulk pricing
+CRM-10441,100441,12/06/2023,Website Form,Qualified,,J. Novak,
+CRM-10442,100442,06/05/2024,Website Form,Lead,,J. Novak,Escalated to account manager
+CRM-10442,100442,02/12/2024,Email Campaign,Proposal Sent,,J. Novak,
+CRM-10442,100442,07/10/2023,Cold Call,Lead,,A. Torres,Requested product demo
+CRM-10443,100443,10/01/2024,Partner,Qualified,26283.69,R. Alsaadi,Escalated to account manager
+CRM-10444,100444,07/24/2023,Partner,Qualified,26576.78,R. Alsaadi,Requested product demo
+CRM-10445,100445,06/12/2024,Partner,Closed Won,20979.75,M. Becker,Interested in bulk pricing
+CRM-10445,100445,03/27/2024,Referral,Negotiation,,A. Torres,Interested in bulk pricing
+CRM-10445,100445,04/29/2023,Referral,Negotiation,38617.87,M. Becker,Requested product demo
+CRM-10446,100446,10/10/2024,Website Form,Closed Won,,S. Iyer,Requested product demo
+CRM-10446,100446,04/25/2024,Partner,Negotiation,1105.92,L. Fontaine,
+CRM-10446,100446,04/18/2024,Trade Show,Closed Won,35117.67,J. Novak,Escalated to account manager
+CRM-10446,100446,02/01/2024,Trade Show,Lead,,L. Fontaine,
+CRM-10449,100449,12/10/2024,Website Form,Lead,4548.57,S. Iyer,Follow up next quarter
+CRM-10449,100449,03/18/2024,Cold Call,Closed Won,41400.7,S. Iyer,Escalated to account manager
+CRM-10450,100450,04/13/2023,Email Campaign,Closed Won,17045.68,R. Alsaadi,Interested in bulk pricing
+CRM-10450,100450,08/14/2023,Cold Call,Proposal Sent,,R. Alsaadi,Escalated to account manager
+CRM-10451,100451,10/18/2023,Website Form,Closed Won,,S. Iyer,Follow up next quarter
+CRM-10451,100451,01/10/2024,Partner,Closed Won,6621.24,L. Fontaine,Follow up next quarter
+CRM-10451,100451,12/13/2023,Trade Show,Negotiation,40471.57,M. Becker,
+CRM-10452,100452,11/11/2024,Email Campaign,Negotiation,11997.39,M. Becker,
+CRM-10452,100452,04/13/2024,Trade Show,Proposal Sent,,A. Torres,Follow up next quarter
+CRM-10453,100453,11/29/2024,Cold Call,Closed Lost,24787.05,M. Becker,Escalated to account manager
+CRM-10453,100453,06/27/2023,Website Form,Closed Lost,8787.37,L. Fontaine,Escalated to account manager
+CRM-10453,100453,05/20/2023,Partner,Closed Won,,L. Fontaine,Escalated to account manager
+CRM-10455,100455,01/03/2025,Cold Call,Closed Lost,6496.57,S. Iyer,Requested product demo
+CRM-10455,100455,11/25/2024,Trade Show,Closed Won,,R. Alsaadi,Interested in bulk pricing
+CRM-10456,100456,08/03/2024,Trade Show,Proposal Sent,24967.52,M. Becker,Follow up next quarter
+CRM-10456,100456,10/30/2024,Website Form,Lead,1977.12,L. Fontaine,Escalated to account manager
+CRM-10456,100456,01/15/2025,Trade Show,Proposal Sent,,A. Torres,Interested in bulk pricing
+CRM-10459,100459,03/26/2024,Website Form,Closed Lost,11120.18,M. Becker,Interested in bulk pricing
+CRM-10459,100459,11/18/2023,Partner,Proposal Sent,6360.47,S. Iyer,Follow up next quarter
+CRM-10461,100461,02/21/2023,Trade Show,Closed Lost,12904.17,L. Fontaine,Follow up next quarter
+CRM-10464,100464,07/20/2024,Website Form,Lead,,M. Becker,Requested product demo
+CRM-10464,100464,04/04/2023,Partner,Closed Won,27229.71,M. Becker,
+CRM-10464,100464,12/17/2024,Email Campaign,Negotiation,36383.44,M. Becker,Interested in bulk pricing
+CRM-10465,100465,05/17/2023,Partner,Proposal Sent,10471.36,M. Becker,
+CRM-10465,100465,03/20/2025,Referral,Negotiation,22806.56,A. Torres,Escalated to account manager
+CRM-10466,100466,02/15/2024,Trade Show,Qualified,33082.54,L. Fontaine,
+CRM-10466,100466,06/10/2023,Email Campaign,Qualified,8713.04,R. Alsaadi,Interested in bulk pricing
+CRM-10466,100466,03/16/2025,Trade Show,Closed Lost,,S. Iyer,Escalated to account manager
+CRM-10467,100467,09/28/2023,Referral,Proposal Sent,21966.77,J. Novak,Escalated to account manager
+CRM-10468,100468,11/20/2023,Cold Call,Lead,,S. Iyer,Requested product demo
+CRM-10468,100468,03/23/2025,Trade Show,Closed Won,25567.3,M. Becker,
+CRM-10469,100469,11/19/2024,Website Form,Closed Lost,21284.64,L. Fontaine,
+CRM-10469,100469,03/23/2024,Trade Show,Lead,8167.47,M. Becker,Requested product demo
+CRM-10469,100469,08/15/2023,Partner,Negotiation,7126.62,M. Becker,
+CRM-10470,100470,06/15/2023,Cold Call,Closed Won,20065.37,R. Alsaadi,
+CRM-10470,100470,05/06/2025,Website Form,Lead,,M. Becker,
+CRM-10471,100471,07/04/2024,Cold Call,Qualified,,S. Iyer,
+CRM-10472,100472,08/09/2024,Trade Show,Closed Lost,5141.55,A. Torres,
+CRM-10472,100472,06/11/2023,Partner,Proposal Sent,25005.41,L. Fontaine,Follow up next quarter
+CRM-10473,100473,07/22/2023,Trade Show,Qualified,11744.14,A. Torres,Requested product demo
+CRM-10474,100474,01/01/2023,Referral,Negotiation,11297.87,L. Fontaine,
+CRM-10474,100474,04/27/2023,Trade Show,Lead,33860.93,J. Novak,
+CRM-10474,100474,05/17/2024,Website Form,Qualified,2131.7,J. Novak,
+CRM-10475,100475,08/18/2023,Referral,Negotiation,42681.43,R. Alsaadi,
+CRM-10475,100475,03/27/2024,Partner,Negotiation,24122.97,J. Novak,Requested product demo
+CRM-10475,100475,07/02/2023,Cold Call,Negotiation,2685.08,M. Becker,
+CRM-10475,100475,08/11/2024,Trade Show,Closed Won,5768.8,L. Fontaine,Requested product demo
+CRM-10477,100477,01/14/2023,Referral,Closed Lost,7522.51,M. Becker,
+CRM-10478,100478,03/20/2024,Partner,Closed Lost,,M. Becker,Interested in bulk pricing
+CRM-10478,100478,10/20/2024,Cold Call,Closed Lost,13684.58,J. Novak,
+CRM-10478,100478,01/07/2025,Referral,Closed Won,15484.13,M. Becker,Follow up next quarter
+CRM-10479,100479,02/14/2023,Referral,Proposal Sent,,L. Fontaine,Interested in bulk pricing
+CRM-10479,100479,04/29/2023,Website Form,Closed Lost,44802.54,S. Iyer,Follow up next quarter
+CRM-10479,100479,03/08/2025,Partner,Proposal Sent,,R. Alsaadi,
+CRM-10480,100480,07/05/2025,Website Form,Lead,13854.87,J. Novak,
+CRM-10480,100480,04/20/2023,Cold Call,Qualified,9394.22,J. Novak,
+CRM-10480,100480,12/30/2024,Cold Call,Negotiation,25249.75,A. Torres,Escalated to account manager
+CRM-10480,100480,02/13/2023,Partner,Negotiation,41631.93,M. Becker,
+CRM-10481,100481,01/06/2024,Trade Show,Closed Won,19429.34,S. Iyer,Interested in bulk pricing
+CRM-10481,100481,05/06/2023,Email Campaign,Lead,2006.72,J. Novak,
+CRM-10481,100481,07/26/2025,Referral,Closed Won,34446.45,A. Torres,Follow up next quarter
+CRM-10482,100482,04/10/2025,Cold Call,Proposal Sent,21564.82,A. Torres,Follow up next quarter
+CRM-10483,100483,10/15/2024,Website Form,Lead,27394.42,A. Torres,Interested in bulk pricing
+CRM-10483,100483,10/24/2023,Cold Call,Negotiation,11223.67,A. Torres,Escalated to account manager
+CRM-10484,100484,07/10/2024,Partner,Negotiation,3098.85,A. Torres,Follow up next quarter
+CRM-10485,100485,08/24/2024,Partner,Proposal Sent,13378.39,R. Alsaadi,
+CRM-10485,100485,01/22/2023,Referral,Negotiation,13808.74,S. Iyer,
+CRM-10486,100486,04/07/2023,Email Campaign,Negotiation,16909.16,S. Iyer,Escalated to account manager
+CRM-10487,100487,01/06/2025,Referral,Proposal Sent,41162.28,R. Alsaadi,Requested product demo
+CRM-10487,100487,09/01/2024,Email Campaign,Qualified,,J. Novak,Requested product demo
+CRM-10487,100487,04/13/2025,Email Campaign,Qualified,24869.31,M. Becker,Escalated to account manager
+CRM-10488,100488,06/03/2025,Partner,Qualified,31198.19,M. Becker,
+CRM-10488,100488,04/18/2024,Trade Show,Closed Lost,13866.0,A. Torres,Interested in bulk pricing
+CRM-10488,100488,05/02/2024,Partner,Closed Lost,19172.85,M. Becker,
+CRM-10489,100489,07/20/2023,Referral,Closed Lost,33449.3,L. Fontaine,Requested product demo
+CRM-10489,100489,02/17/2024,Partner,Closed Won,18109.55,J. Novak,Interested in bulk pricing
+CRM-10489,100489,06/08/2024,Referral,Closed Won,37840.1,M. Becker,
+CRM-10489,100489,01/30/2025,Website Form,Closed Lost,8174.35,S. Iyer,Requested product demo
+CRM-10491,100491,11/16/2023,Email Campaign,Proposal Sent,,M. Becker,Escalated to account manager
+CRM-10491,100491,11/16/2024,Trade Show,Qualified,40200.47,R. Alsaadi,Interested in bulk pricing
+CRM-10491,100491,05/04/2024,Referral,Lead,6886.73,R. Alsaadi,Interested in bulk pricing
+CRM-10493,100493,11/06/2023,Website Form,Proposal Sent,41394.15,J. Novak,Interested in bulk pricing
+CRM-10493,100493,01/25/2024,Cold Call,Lead,28593.79,A. Torres,Follow up next quarter
+CRM-10493,100493,08/22/2023,Cold Call,Proposal Sent,26912.99,J. Novak,
+CRM-10494,100494,09/10/2023,Cold Call,Proposal Sent,3102.78,R. Alsaadi,Follow up next quarter
+CRM-10496,100496,10/05/2024,Partner,Closed Won,,L. Fontaine,
+CRM-10497,100497,06/08/2023,Email Campaign,Negotiation,18262.87,M. Becker,Follow up next quarter
+CRM-10497,100497,12/26/2024,Email Campaign,Closed Lost,27163.8,M. Becker,Requested product demo
+CRM-10497,100497,08/03/2024,Partner,Proposal Sent,22791.77,R. Alsaadi,Follow up next quarter
+CRM-10497,100497,02/09/2023,Referral,Proposal Sent,,L. Fontaine,Requested product demo
+CRM-10498,100498,03/07/2025,Email Campaign,Negotiation,21285.64,R. Alsaadi,Requested product demo
+CRM-10498,100498,07/31/2025,Website Form,Closed Lost,36499.19,M. Becker,
+CRM-10498,100498,12/01/2024,Partner,Closed Lost,6540.51,J. Novak,
+CRM-10498,100498,12/09/2023,Trade Show,Proposal Sent,,J. Novak,
+CRM-10499,100499,04/13/2025,Website Form,Qualified,3493.21,A. Torres,Follow up next quarter
+CRM-10499,100499,06/23/2025,Cold Call,Closed Lost,42967.76,J. Novak,Interested in bulk pricing

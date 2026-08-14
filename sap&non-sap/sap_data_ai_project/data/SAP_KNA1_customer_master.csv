@@ -1,0 +1,501 @@
+KUNNR,NAME1,LAND1,ORT01,PSTLZ,STRAS,TELF1,KTOKD,BRSCH,ERDAT
+100000,Priya Patel,US,New York,28289,755 Main St,+87-2458591,0002,Logistics,20180511
+100001,Ibrahim & Sons,DE,Berlin,13478,575 Industrial Rd,+92-8038374,0001,Healthcare,20230114
+100002,James Müller,JP,Osaka,65392,349 Market Ave,+20-4612365,0002,Electronics,20190223
+100003,Kowalski & Sons,US,Chicago,44671,827 Main St,+94-8707870,0001,Manufacturing,20220331
+100004,Lopez Retail Group,US,Dallas,85674,197 Main St,+6-4823498,0001,FMCG,20181123
+100005,Ali Retail Group,GB,London,31319,380 Market Ave,+27-5479144,0001,Manufacturing,20191202
+100006,Andersen AG,CN,Shanghai,93886,705 Industrial Rd,+88-6440561,0001,Retail,20200727
+100007,Chen LLC,DE,Munich,84341,898 Market Ave,+28-9375710,0001,Logistics,20230223
+100008,Tanaka Partners,IN,Bangalore,44438,765 Park Blvd,+75-7700828,0001,Electronics,20200617
+100009,Garcia Ltd,IN,Delhi,30033,643 Industrial Rd,+88-8082668,0001,Manufacturing,20220426
+100010,Tanaka GmbH,SG,Singapore,99166,739 Main St,+88-5476583,0001,Electronics,20190402
+100011,Smith AG,FR,Lyon,75612,781 Industrial Rd,+65-2785277,0001,FMCG,20230911
+100012,Müller Partners,JP,Tokyo,79514,941 Main St,+77-6438436,0001,Pharma,20180321
+100013,Emma Patel,US,Chicago,17592,247 Main St,+11-9153566,0002,Manufacturing,20231222
+100014,Tanaka Inc,IN,Mumbai,44741,541 Park Blvd,+28-4374754,0001,FMCG,20220623
+100015,Omar Khan,AE,Abu Dhabi,42493,231 Main St,+44-1352896,0002,Healthcare,20200621
+100016,Maria Patel,DE,Berlin,18834,928 Main St,+43-2188789,0002,Healthcare,20210214
+100017,Diallo & Sons,BR,Sao Paulo,71953,249 Park Blvd,+53-4194548,0001,Manufacturing,20190202
+100018,Ali GmbH,SG,Singapore,98259,670 Main St,+8-7754864,0001,Electronics,20190324
+100019,Ali Inc,GB,London,65296,188 Market Ave,+60-5191056,0001,Manufacturing,20221221
+100020,Tanaka GmbH,CN,Shanghai,22224,949 Industrial Rd,+22-7818496,0001,Pharma,20230526
+100021,Anna Andersen,GB,Manchester,10282,400 Market Ave,+59-5785687,0002,Logistics,20230617
+100022,Garcia & Sons,IN,Mumbai,81066,63 Market Ave,+8-1841248,0001,Pharma,20230822
+100023,Ibrahim Ltd,CN,Shanghai,34356,71 Main St,+87-4946066,0001,Logistics,20190507
+100024,Garcia & Sons,JP,Tokyo,20745,430 Market Ave,+34-4426900,0001,Electronics,20200904
+100025,Kim Holdings,FR,Lyon,51441,952 Main St,+2-8688755,0001,Manufacturing,20181028
+100026,Johnson Retail Group,CN,Shanghai,19016,901 Industrial Rd,+48-5781295,0001,Automotive,20221130
+100027,Ibrahim GmbH,CN,Shenzhen,97538,837 Market Ave,+85-2737893,0001,Automotive,20201219
+100028,John Rossi,US,New York,46930,620 Industrial Rd,+92-6752576,0002,Healthcare,20201217
+100029,Garcia Ltd,CN,Shenzhen,93136,434 Market Ave,+6-1059486,0001,Electronics,20190620
+100030,Laura Costa,FR,Paris,83519,10 Main St,+10-3500715,0002,Retail,20220221
+100031,Garcia AG,JP,Tokyo,57795,921 Main St,+46-4524499,0001,Healthcare,20190226
+100032,John Patel,AE,Abu Dhabi,31299,820 Industrial Rd,+53-1415846,0002,Automotive,20210922
+100033,Khan Trading Co,SG,Singapore,15075,880 Park Blvd,+29-4348276,0001,Pharma,20211203
+100034,Silva Trading Co,FR,Paris,53025,286 Main St,+99-5682940,0001,Electronics,20230918
+100035,Fatima Rossi,SG,Singapore,33405,595 Market Ave,+5-2818692,0002,Logistics,20211116
+100036,Ibrahim Ltd,AE,Abu Dhabi,60488,922 Industrial Rd,+33-1744682,0001,Logistics,20180107
+100037,Chen Retail Group,CN,Shanghai,91678,322 Main St,+93-6038571,0001,FMCG,20220731
+100038,Tanaka Inc,AE,Abu Dhabi,35144,431 Park Blvd,+87-3919694,0001,FMCG,20220722
+100039,Silva Trading Co,CN,Shanghai,86019,622 Market Ave,+60-8411939,0001,Pharma,20200525
+100040,Anna Chen,CN,Shenzhen,47196,528 Market Ave,+12-4940441,0002,FMCG,20200709
+100041,Patel Holdings,GB,London,90120,871 Main St,+59-7953166,0001,Healthcare,20220422
+100042,Smith Ltd,BR,Rio de Janeiro,65724,225 Industrial Rd,+90-9689889,0001,Pharma,20180725
+100043,Fatima Ali,CN,Shanghai,27477,821 Park Blvd,+86-9910914,0002,Electronics,20221218
+100044,Laura Ali,JP,Osaka,30861,762 Park Blvd,+58-5348512,0002,Healthcare,20210209
+100045,Rossi Holdings,CN,Shenzhen,20155,731 Market Ave,+31-5558623,0001,Electronics,20210802
+100046,Patel Trading Co,CN,Shanghai,30028,724 Industrial Rd,+9-7960328,0001,Logistics,20210917
+100047,Silva Trading Co,CN,Shenzhen,61049,927 Main St,+98-7381734,0001,Pharma,20180125
+100048,Grace Tanaka,AE,Abu Dhabi,81582,820 Industrial Rd,+63-4681284,0002,FMCG,20221121
+100049,Andersen Inc,BR,Sao Paulo,71261,942 Industrial Rd,+80-9961107,0001,Retail,20220602
+100050,Costa Inc,JP,Tokyo,70515,187 Main St,+34-7360307,0001,Electronics,20200516
+100051,Andersen AG,BR,Rio de Janeiro,65255,259 Main St,+61-1325197,0001,Retail,20211204
+100052,Maria Smith,GB,London,42411,205 Main St,+80-3556551,0002,Healthcare,20190602
+100053,Silva Holdings,BR,Sao Paulo,43586,786 Market Ave,+22-2921542,0001,Automotive,20210628
+100054,Kim & Sons,US,Dallas,98781,930 Park Blvd,+51-4327421,0001,Manufacturing,20200921
+100055,Aisha Khan,US,Dallas,84177,802 Main St,+45-9937982,0002,Logistics,20220226
+100056,Smith Trading Co,US,Dallas,74251,109 Park Blvd,+47-8713146,0001,Automotive,20221119
+100057,Rossi & Sons,IN,Delhi,80539,794 Park Blvd,+60-8307727,0001,FMCG,20210813
+100058,Ali LLC,GB,London,70910,584 Park Blvd,+44-1481506,0001,Pharma,20210824
+100059,Rossi Retail Group,IN,Bangalore,46655,902 Market Ave,+72-1170307,0001,Healthcare,20181217
+100060,Patel Holdings,GB,Manchester,94659,729 Park Blvd,+58-1289293,0001,Manufacturing,20210420
+100061,Kim & Sons,GB,Manchester,58368,485 Market Ave,+55-6549757,0001,Electronics,20230202
+100062,Khan LLC,FR,Lyon,51359,123 Industrial Rd,+25-4630331,0001,Pharma,20210206
+100063,David Kim,JP,Osaka,39816,370 Industrial Rd,+39-1237370,0002,Automotive,20210128
+100064,Johnson Holdings,DE,Berlin,23446,894 Main St,+74-5770422,0001,Pharma,20230515
+100065,Garcia AG,BR,Rio de Janeiro,72616,117 Main St,+52-9250138,0001,Manufacturing,20180808
+100066,Emma Chen,IN,Mumbai,42530,122 Park Blvd,+78-4786401,0002,Logistics,20230120
+100067,Grace Kim,BR,Rio de Janeiro,84531,636 Main St,+79-2664863,0002,Healthcare,20200514
+100068,Müller Partners,FR,Paris,19838,161 Main St,+53-8558197,0001,Pharma,20210407
+100069,Kim Holdings,DE,Berlin,19329,704 Industrial Rd,+34-4318855,0001,Logistics,20190416
+100070,Rossi Inc,CN,Shanghai,19359,62 Industrial Rd,+40-5842082,0001,Pharma,20190525
+100071,Rossi Partners,BR,Rio de Janeiro,80776,506 Park Blvd,+11-1668752,0001,Logistics,20210813
+100072,Patel & Sons,JP,Osaka,86955,974 Main St,+98-5521644,0001,Retail,20191219
+100073,Anna Diallo,BR,Rio de Janeiro,67132,651 Park Blvd,+12-8885465,0002,Electronics,20220731
+100074,Müller Retail Group,AE,Abu Dhabi,63955,711 Park Blvd,+37-7718473,0001,Retail,20230206
+100075,Khan Trading Co,US,Chicago,77449,845 Main St,+85-8750676,0001,Logistics,20180811
+100076,Novak Holdings,GB,Manchester,16764,209 Market Ave,+71-3198037,0001,FMCG,20221130
+100077,Lopez LLC,BR,Sao Paulo,30758,319 Main St,+71-7844947,0001,Manufacturing,20200709
+100078,John Novak,US,Chicago,48254,522 Market Ave,+54-9094999,0002,Pharma,20200925
+100079,Lopez Partners,BR,Sao Paulo,27892,885 Main St,+36-7961578,0001,Electronics,20230911
+100080,Kim & Sons,FR,Paris,86011,676 Park Blvd,+20-8491822,0001,Pharma,20211114
+100081,Nguyen LLC,AE,Abu Dhabi,41300,586 Park Blvd,+30-7891662,0001,Retail,20210727
+100082,Johnson Holdings,BR,Rio de Janeiro,14852,130 Market Ave,+13-8387112,0001,Manufacturing,20231125
+100083,Grace Johnson,BR,Sao Paulo,19807,481 Market Ave,+44-7668663,0002,Manufacturing,20210907
+100084,Elena Tanaka,CN,Shenzhen,14705,633 Main St,+31-5821419,0002,Healthcare,20190106
+100085,Fatima Ali,SG,Singapore,31805,711 Market Ave,+4-1771600,0002,Electronics,20180818
+100086,Johnson LLC,FR,Lyon,79621,422 Industrial Rd,+22-3937176,0001,Manufacturing,20220416
+100087,Diallo Inc,JP,Tokyo,40433,473 Market Ave,+59-5283671,0001,Retail,20230321
+100088,Kowalski & Sons,FR,Paris,49210,655 Park Blvd,+89-5195951,0001,Pharma,20210522
+100089,Fatima Patel,GB,Manchester,59986,586 Market Ave,+74-5963914,0002,FMCG,20180331
+100090,Garcia & Sons,SG,Singapore,75107,853 Market Ave,+30-6910964,0001,Healthcare,20200218
+100091,Johnson Ltd,JP,Osaka,92242,662 Main St,+40-8395785,0001,Retail,20220203
+100092,Mohammed Costa,IN,Mumbai,33021,206 Industrial Rd,+70-7138070,0002,FMCG,20191105
+100093,Emma Nguyen,FR,Lyon,25095,480 Main St,+19-4785186,0002,Logistics,20220207
+100094,Tanaka Ltd,US,Chicago,69609,378 Market Ave,+75-7392547,0001,Electronics,20190320
+100095,Tanaka Retail Group,GB,Manchester,89964,227 Main St,+82-8789116,0001,FMCG,20220731
+100096,Garcia AG,US,New York,74569,119 Main St,+31-3276065,0001,Logistics,20230202
+100097,Johnson Trading Co,AE,Abu Dhabi,95841,102 Park Blvd,+79-7847048,0001,FMCG,20180515
+100098,Patel Retail Group,AE,Dubai,23022,703 Market Ave,+70-7017548,0001,Retail,20220619
+100099,Omar Chen,FR,Paris,96870,218 Main St,+7-6595355,0002,Healthcare,20190531
+100100,Tanaka LLC,JP,Tokyo,86858,222 Industrial Rd,+43-3475548,0001,Retail,20210209
+100101,Müller Ltd,IN,Mumbai,96646,888 Main St,+17-1249314,0001,Electronics,20200901
+100102,Rossi GmbH,JP,Osaka,26614,760 Park Blvd,+68-2906718,0001,Manufacturing,20230505
+100103,Khan Holdings,BR,Rio de Janeiro,76039,227 Main St,+94-9748499,0001,FMCG,20230220
+100104,Liu Costa,DE,Berlin,99928,111 Park Blvd,+92-8441741,0002,Manufacturing,20181127
+100105,Rossi & Sons,AE,Dubai,92978,600 Market Ave,+49-9901266,0001,FMCG,20230202
+100106,Khan Partners,CN,Shenzhen,38183,441 Park Blvd,+30-7942639,0001,Electronics,20230201
+100107,Mohammed Costa,SG,Singapore,50963,682 Market Ave,+48-3560856,0002,Pharma,20181002
+100108,Khan Retail Group,US,New York,27054,570 Main St,+76-6530541,0001,Manufacturing,20220810
+100109,Maria Kim,AE,Abu Dhabi,88696,320 Market Ave,+14-9512969,0002,Healthcare,20190926
+100110,Sofia Tanaka,BR,Sao Paulo,58176,118 Market Ave,+74-4794319,0002,Logistics,20180418
+100111,Rossi AG,JP,Osaka,54541,360 Main St,+24-3403361,0001,Logistics,20181013
+100112,Smith Ltd,IN,Delhi,79531,221 Park Blvd,+54-8610913,0001,Electronics,20191007
+100113,Kenji Lopez,AE,Abu Dhabi,21135,905 Main St,+20-3640899,0002,Retail,20181201
+100114,Novak & Sons,FR,Lyon,67939,425 Market Ave,+28-9595744,0001,Manufacturing,20211114
+100115,Diallo Holdings,SG,Singapore,79066,684 Market Ave,+6-4699685,0001,Logistics,20180813
+100116,Silva Inc,DE,Berlin,43491,297 Market Ave,+16-1129686,0001,Pharma,20221030
+100117,Patel Partners,IN,Mumbai,83233,854 Market Ave,+10-7661748,0001,Retail,20221122
+100118,Mohammed Diallo,DE,Munich,66267,588 Park Blvd,+91-8007741,0002,FMCG,20190417
+100119,Anna Lopez,SG,Singapore,70305,852 Market Ave,+12-8326807,0002,Manufacturing,20200923
+100120,Andersen AG,SG,Singapore,54500,227 Market Ave,+22-2281433,0001,Manufacturing,20231214
+100121,Sofia Kowalski,CN,Shanghai,94599,835 Industrial Rd,+31-2724773,0002,Automotive,20201114
+100122,Chen Inc,GB,London,92306,506 Park Blvd,+97-8531380,0001,Electronics,20210718
+100123,Ali AG,IN,Bangalore,46002,606 Main St,+46-9511700,0001,Manufacturing,20210625
+100124,Kowalski AG,BR,Rio de Janeiro,20057,661 Main St,+79-9507186,0001,Logistics,20230311
+100125,Diallo LLC,JP,Tokyo,52143,620 Park Blvd,+65-3531028,0001,Retail,20230120
+100126,Wei Ibrahim,US,Chicago,94689,177 Main St,+32-8344365,0002,Pharma,20231117
+100127,Kim Trading Co,CN,Shanghai,63578,794 Market Ave,+87-1878547,0001,Electronics,20180927
+100128,Andersen AG,AE,Dubai,43029,742 Industrial Rd,+43-2367376,0001,Automotive,20211203
+100129,Chen AG,FR,Lyon,83259,386 Market Ave,+17-9831414,0001,Manufacturing,20221001
+100130,Kim Inc,CN,Shenzhen,38074,350 Park Blvd,+25-4800761,0001,Automotive,20190927
+100131,Fatima Ibrahim,US,Chicago,80748,856 Main St,+85-6649968,0002,Automotive,20220324
+100132,Lopez Inc,IN,Mumbai,67366,45 Park Blvd,+47-4985095,0001,Pharma,20210313
+100133,Kim Holdings,BR,Sao Paulo,35430,377 Park Blvd,+60-5727345,0001,Logistics,20230822
+100134,David Lopez,CN,Shenzhen,28140,894 Market Ave,+7-9062973,0002,Electronics,20190225
+100135,Müller AG,CN,Shanghai,68893,928 Industrial Rd,+56-2538698,0001,Healthcare,20230122
+100136,Andersen Partners,AE,Dubai,59015,242 Park Blvd,+11-7289990,0001,Healthcare,20180426
+100137,Mohammed Johnson,AE,Dubai,28035,40 Market Ave,+61-3328554,0002,Pharma,20230112
+100138,James Rossi,JP,Tokyo,38266,856 Industrial Rd,+71-9854536,0002,Logistics,20190401
+100139,Garcia LLC,FR,Paris,65027,655 Park Blvd,+9-2859886,0001,Pharma,20180309
+100140,Emma Costa,CN,Shanghai,10205,630 Market Ave,+31-7988844,0002,Automotive,20181217
+100141,Ibrahim Partners,CN,Shenzhen,76496,806 Main St,+50-8887557,0001,Retail,20220504
+100142,Sofia Chen,AE,Abu Dhabi,55193,247 Main St,+99-6578736,0002,Automotive,20180701
+100143,Anna Ali,AE,Abu Dhabi,72722,647 Industrial Rd,+18-2058651,0002,Pharma,20180601
+100144,Silva GmbH,FR,Paris,51365,956 Market Ave,+66-7681090,0001,Pharma,20201103
+100145,Kowalski GmbH,DE,Hamburg,95948,340 Market Ave,+16-7174337,0001,Logistics,20220627
+100146,Müller Holdings,BR,Rio de Janeiro,75211,377 Market Ave,+11-8121922,0001,Manufacturing,20221030
+100147,Nguyen Ltd,JP,Tokyo,20494,336 Market Ave,+40-8481225,0001,Logistics,20191114
+100148,Kowalski & Sons,BR,Rio de Janeiro,67008,282 Main St,+10-7815076,0001,Electronics,20231003
+100149,Lopez Holdings,IN,Mumbai,14561,130 Main St,+31-7145971,0001,Electronics,20220418
+100150,Ali Retail Group,JP,Tokyo,58760,455 Main St,+74-3310140,0001,Electronics,20220619
+100151,Khan GmbH,AE,Abu Dhabi,34385,512 Park Blvd,+72-2975701,0001,FMCG,20201202
+100152,Emma Novak,BR,Sao Paulo,36237,126 Industrial Rd,+10-8584017,0002,Automotive,20221229
+100153,Mohammed Kowalski,US,Dallas,18511,564 Market Ave,+39-3642499,0002,Automotive,20220120
+100154,Silva Inc,CN,Shanghai,41029,810 Park Blvd,+4-7054838,0001,Electronics,20230330
+100155,Chen Ltd,CN,Shanghai,50539,408 Park Blvd,+68-7891998,0001,Logistics,20181030
+100156,Ali Holdings,IN,Bangalore,99143,530 Market Ave,+17-4052834,0001,Automotive,20221108
+100157,Ahmed Johnson,CN,Shanghai,49862,169 Industrial Rd,+42-4782763,0002,Electronics,20231027
+100158,Tanaka AG,FR,Paris,26406,641 Market Ave,+79-9950276,0001,Manufacturing,20230821
+100159,John Müller,IN,Delhi,96341,640 Market Ave,+73-1691125,0002,Retail,20181129
+100160,Carlos Silva,DE,Hamburg,84991,427 Main St,+64-5859883,0002,FMCG,20230602
+100161,Chen GmbH,GB,Manchester,30719,451 Park Blvd,+62-8792046,0001,Healthcare,20211025
+100162,Nguyen Retail Group,JP,Tokyo,62260,134 Market Ave,+66-2781470,0001,Electronics,20200917
+100163,Patel Inc,BR,Sao Paulo,22689,52 Market Ave,+50-8015136,0001,Healthcare,20191017
+100164,Müller Holdings,AE,Abu Dhabi,77466,479 Park Blvd,+40-9344488,0001,Retail,20190104
+100165,David Diallo,SG,Singapore,56254,50 Main St,+37-9302946,0002,Pharma,20210316
+100166,Grace Johnson,CN,Shanghai,44664,745 Market Ave,+98-7765480,0002,Electronics,20180705
+100167,Silva Retail Group,SG,Singapore,82512,296 Main St,+50-9460003,0001,Pharma,20210219
+100168,Khan Trading Co,JP,Tokyo,58915,814 Market Ave,+72-7133857,0001,Automotive,20200326
+100169,Garcia GmbH,JP,Osaka,27961,731 Market Ave,+61-9712957,0001,Pharma,20190903
+100170,Lopez Retail Group,JP,Tokyo,31299,403 Market Ave,+76-6643410,0001,Pharma,20210512
+100171,Khan Trading Co,BR,Sao Paulo,86507,316 Main St,+77-8962302,0001,FMCG,20200721
+100172,Ibrahim & Sons,DE,Hamburg,59832,152 Industrial Rd,+5-2843740,0001,Healthcare,20180319
+100173,Costa LLC,BR,Rio de Janeiro,63788,514 Park Blvd,+95-2044906,0001,Automotive,20231026
+100174,Elena Ibrahim,GB,Manchester,59391,322 Industrial Rd,+59-9944387,0002,Electronics,20211222
+100175,Patel AG,FR,Lyon,83149,306 Industrial Rd,+39-5848684,0001,Healthcare,20230626
+100176,Rossi AG,AE,Abu Dhabi,25974,588 Park Blvd,+51-6790398,0001,Automotive,20210404
+100177,Wei Kowalski,DE,Munich,67983,672 Market Ave,+96-9037616,0002,Healthcare,20200407
+100178,Carlos Johnson,CN,Shenzhen,24316,631 Industrial Rd,+32-1851702,0002,Healthcare,20200811
+100179,Novak Ltd,DE,Berlin,99285,790 Industrial Rd,+1-3649811,0001,Logistics,20230503
+100180,Emma Nguyen,BR,Sao Paulo,47409,662 Main St,+99-2500901,0002,Healthcare,20240101
+100181,Müller GmbH,DE,Berlin,62034,807 Park Blvd,+24-5856449,0001,Retail,20180207
+100182,Mohammed Kim,FR,Paris,69552,657 Park Blvd,+18-9459284,0002,Pharma,20210122
+100183,Ali AG,GB,London,34405,15 Market Ave,+38-4240708,0001,Automotive,20220719
+100184,Khan Inc,SG,Singapore,28430,489 Market Ave,+32-1114590,0001,FMCG,20220421
+100185,Mohammed Kim,GB,Manchester,86344,741 Main St,+34-7032283,0002,Healthcare,20180912
+100186,Andersen Partners,US,Chicago,50760,707 Main St,+82-5949909,0001,Electronics,20200623
+100187,Ali & Sons,GB,London,58971,426 Park Blvd,+97-4664338,0001,Healthcare,20181202
+100188,Kowalski Ltd,CN,Shenzhen,83946,115 Main St,+71-9480665,0001,Healthcare,20190906
+100189,Omar Khan,IN,Bangalore,99167,211 Park Blvd,+12-9562677,0002,Pharma,20180816
+100190,Ali & Sons,BR,Sao Paulo,17567,573 Park Blvd,+87-6170227,0001,Retail,20220610
+100191,Kenji Chen,FR,Paris,15936,434 Market Ave,+90-2069713,0002,Retail,20181010
+100192,Müller Inc,BR,Sao Paulo,94085,747 Park Blvd,+48-7416943,0001,Pharma,20220327
+100193,Tanaka Inc,SG,Singapore,95660,881 Market Ave,+16-3994290,0001,Logistics,20231207
+100194,James Smith,IN,Delhi,49107,475 Park Blvd,+69-7363203,0002,Healthcare,20201010
+100195,Silva Ltd,BR,Rio de Janeiro,14222,829 Park Blvd,+79-1262492,0001,Healthcare,20200424
+100196,Ali & Sons,US,New York,98083,721 Main St,+32-1742169,0001,Logistics,20221203
+100197,Maria Johnson,GB,London,76046,297 Industrial Rd,+94-6350316,0002,Electronics,20200828
+100198,Ahmed Patel,FR,Paris,64206,308 Market Ave,+8-3938247,0002,Logistics,20230724
+100199,Liu Ibrahim,DE,Munich,51777,714 Park Blvd,+53-3503456,0002,FMCG,20220322
+100200,Patel AG,IN,Delhi,28920,826 Park Blvd,+8-7923579,0001,Logistics,20231211
+100201,Silva Retail Group,IN,Bangalore,94765,81 Park Blvd,+48-2551288,0001,Healthcare,20180731
+100202,Lopez GmbH,FR,Lyon,19539,193 Industrial Rd,+62-4504577,0001,Electronics,20210526
+100203,Fatima Novak,DE,Berlin,41797,713 Industrial Rd,+51-5015307,0002,Electronics,20210305
+100204,Kowalski AG,SG,Singapore,44283,369 Park Blvd,+60-2654371,0001,Pharma,20210804
+100205,Garcia & Sons,GB,Manchester,39002,760 Industrial Rd,+3-5375063,0001,Logistics,20210424
+100206,Andersen & Sons,IN,Mumbai,42208,512 Market Ave,+33-9197701,0001,Pharma,20230303
+100207,Anna Johnson,IN,Delhi,81636,501 Industrial Rd,+70-1985360,0002,Retail,20181101
+100208,Patel Ltd,DE,Berlin,29795,10 Industrial Rd,+65-8650572,0001,Electronics,20180905
+100209,Smith GmbH,JP,Osaka,79758,565 Park Blvd,+2-1280618,0001,FMCG,20210320
+100210,Grace Müller,DE,Hamburg,24026,941 Main St,+68-3498085,0002,Healthcare,20200226
+100211,Carlos Andersen,JP,Osaka,20357,383 Park Blvd,+59-5080351,0002,Healthcare,20210513
+100212,Maria Chen,US,Dallas,63120,389 Park Blvd,+71-8986040,0002,Retail,20180208
+100213,Costa Retail Group,IN,Mumbai,84167,879 Main St,+68-1713900,0001,Healthcare,20200515
+100214,Chen AG,JP,Osaka,81176,578 Main St,+23-6276177,0001,Retail,20200428
+100215,Liu Chen,JP,Tokyo,49226,167 Industrial Rd,+73-7528964,0002,Electronics,20220422
+100216,Ahmed Kowalski,IN,Delhi,17038,101 Park Blvd,+30-2275374,0002,Electronics,20220613
+100217,Ali Holdings,AE,Dubai,39902,365 Park Blvd,+56-4116163,0001,Logistics,20181218
+100218,Wei Chen,JP,Osaka,45123,158 Park Blvd,+92-3588336,0002,Logistics,20210721
+100219,Kim Holdings,AE,Dubai,57175,780 Market Ave,+14-3223098,0001,Manufacturing,20200207
+100220,Ibrahim Trading Co,SG,Singapore,23538,27 Main St,+46-2561359,0001,Electronics,20220427
+100221,Chen Partners,DE,Munich,41816,586 Industrial Rd,+88-7387623,0001,Automotive,20190723
+100222,Johnson Ltd,FR,Lyon,31916,446 Market Ave,+54-6029008,0001,Pharma,20181112
+100223,Elena Lopez,AE,Abu Dhabi,90828,201 Park Blvd,+14-3273137,0002,FMCG,20180128
+100224,Liu Nguyen,SG,Singapore,67700,343 Park Blvd,+84-3283789,0002,FMCG,20210806
+100225,Müller Trading Co,JP,Tokyo,51830,299 Park Blvd,+74-5067204,0001,Electronics,20220321
+100226,Diallo LLC,FR,Lyon,87624,559 Industrial Rd,+88-1451577,0001,Pharma,20200508
+100227,Wei Costa,BR,Rio de Janeiro,98208,512 Industrial Rd,+82-6080688,0002,Healthcare,20201031
+100228,Andersen Ltd,IN,Delhi,68860,613 Park Blvd,+75-7724393,0001,Logistics,20180531
+100229,Patel Retail Group,AE,Dubai,31802,663 Main St,+73-7704473,0001,Electronics,20221030
+100230,Patel Partners,US,New York,77999,572 Industrial Rd,+58-7276684,0001,Logistics,20230312
+100231,Smith Holdings,JP,Tokyo,23703,303 Park Blvd,+11-2947320,0001,Automotive,20211127
+100232,Silva Partners,FR,Lyon,73298,357 Park Blvd,+13-8351204,0001,Pharma,20210730
+100233,Khan GmbH,US,Chicago,54967,664 Main St,+87-3757404,0001,Healthcare,20231015
+100234,Tanaka Trading Co,IN,Delhi,70562,238 Park Blvd,+81-4094587,0001,Automotive,20221106
+100235,David Ali,SG,Singapore,87621,440 Park Blvd,+1-4603680,0002,Healthcare,20210214
+100236,Tanaka Inc,US,Dallas,57945,334 Industrial Rd,+59-2911847,0001,FMCG,20230628
+100237,Lopez Trading Co,CN,Shenzhen,86939,117 Market Ave,+46-8681625,0001,Automotive,20210503
+100238,Nguyen Ltd,JP,Tokyo,41270,313 Main St,+24-7263036,0001,Automotive,20230924
+100239,Diallo Trading Co,SG,Singapore,65448,191 Park Blvd,+82-3906397,0001,Automotive,20230629
+100240,Ali & Sons,FR,Paris,17026,887 Market Ave,+2-9130388,0001,Automotive,20200310
+100241,Novak Trading Co,SG,Singapore,68176,501 Industrial Rd,+11-1517756,0001,Healthcare,20210411
+100242,Kim Inc,DE,Munich,69942,580 Park Blvd,+71-9569902,0001,Manufacturing,20190413
+100243,Garcia Holdings,FR,Lyon,81611,224 Park Blvd,+14-5152891,0001,FMCG,20180513
+100244,Chen Holdings,BR,Rio de Janeiro,25386,795 Industrial Rd,+27-6882609,0001,Logistics,20191111
+100245,David Garcia,JP,Tokyo,84720,360 Market Ave,+77-3824903,0002,Electronics,20210413
+100246,Ahmed Khan,FR,Lyon,27771,986 Park Blvd,+8-5652716,0002,Automotive,20190628
+100247,Priya Andersen,GB,London,74154,146 Market Ave,+81-7949543,0002,Logistics,20230126
+100248,Wei Andersen,US,Dallas,77582,768 Market Ave,+89-7191986,0002,Pharma,20230623
+100249,Wei Ali,AE,Dubai,93209,681 Market Ave,+9-9966154,0002,Logistics,20200611
+100250,Nguyen AG,SG,Singapore,54270,561 Industrial Rd,+73-9142618,0001,Electronics,20180718
+100251,Ali GmbH,DE,Berlin,26284,952 Industrial Rd,+57-8659103,0001,Retail,20221019
+100252,Emma Müller,GB,London,45916,96 Market Ave,+33-2382787,0002,Electronics,20191109
+100253,Patel Trading Co,DE,Munich,95915,94 Main St,+1-4580613,0001,Pharma,20181116
+100254,Ali GmbH,IN,Delhi,11056,713 Market Ave,+16-8085252,0001,Automotive,20230511
+100255,Khan Ltd,US,New York,51071,377 Market Ave,+18-7420993,0001,Automotive,20190809
+100256,Lopez Inc,US,Dallas,67684,360 Industrial Rd,+81-3539636,0001,Logistics,20221218
+100257,John Khan,GB,London,87276,748 Park Blvd,+45-8203947,0002,Electronics,20190727
+100258,Patel Partners,GB,Manchester,88774,615 Market Ave,+89-1450038,0001,FMCG,20200421
+100259,Emma Garcia,CN,Shanghai,41370,507 Park Blvd,+15-5044680,0002,Pharma,20181018
+100260,Mohammed Johnson,CN,Shanghai,60703,882 Park Blvd,+47-3898604,0002,Pharma,20181026
+100261,Rossi LLC,DE,Hamburg,15220,945 Main St,+51-9499515,0001,FMCG,20230815
+100262,Wei Tanaka,SG,Singapore,80471,631 Industrial Rd,+36-2402526,0002,FMCG,20181120
+100263,John Tanaka,CN,Shanghai,52827,401 Main St,+40-8339797,0002,Healthcare,20180826
+100264,Fatima Ali,GB,London,90254,624 Main St,+40-3946849,0002,Manufacturing,20180221
+100265,Novak Retail Group,IN,Delhi,78551,530 Market Ave,+22-7238933,0001,Automotive,20210105
+100266,Costa AG,US,New York,78662,66 Market Ave,+92-2293020,0001,Pharma,20230208
+100267,Diallo Inc,CN,Shenzhen,58193,162 Market Ave,+99-2726457,0001,Manufacturing,20200724
+100268,Smith LLC,CN,Shanghai,16026,484 Market Ave,+50-3518002,0001,Automotive,20180525
+100269,Patel Trading Co,CN,Shenzhen,51934,278 Main St,+74-7254683,0001,Manufacturing,20230819
+100270,Ibrahim GmbH,DE,Berlin,62550,71 Park Blvd,+37-6212643,0001,Electronics,20181220
+100271,Silva AG,CN,Shenzhen,83899,804 Market Ave,+95-5069884,0001,Pharma,20220217
+100272,David Tanaka,JP,Osaka,42129,155 Main St,+53-1401147,0002,Healthcare,20211119
+100273,Andersen AG,DE,Munich,23624,211 Industrial Rd,+54-9254874,0001,Retail,20190807
+100274,Patel Partners,FR,Paris,64140,718 Market Ave,+59-2424426,0001,Manufacturing,20230902
+100275,Wei Diallo,IN,Delhi,84425,64 Park Blvd,+85-3192921,0002,Healthcare,20210409
+100276,Liu Nguyen,FR,Lyon,51688,464 Market Ave,+30-2253047,0002,Healthcare,20190712
+100277,Müller Holdings,JP,Tokyo,71086,322 Park Blvd,+16-9991321,0001,Electronics,20200430
+100278,Khan Ltd,BR,Rio de Janeiro,30658,827 Market Ave,+91-1676621,0001,Healthcare,20210904
+100279,Sofia Andersen,IN,Mumbai,77300,51 Market Ave,+34-3917016,0002,Retail,20220715
+100280,Khan Inc,BR,Sao Paulo,25919,13 Main St,+29-3193037,0001,Healthcare,20220629
+100281,Rossi Ltd,AE,Dubai,12857,67 Industrial Rd,+83-8439543,0001,Automotive,20190112
+100282,Ali GmbH,AE,Dubai,32018,947 Park Blvd,+93-7626978,0001,Pharma,20180501
+100283,Silva Inc,SG,Singapore,46042,287 Park Blvd,+20-1581321,0001,Healthcare,20210423
+100284,Elena Garcia,BR,Rio de Janeiro,21497,287 Park Blvd,+18-8033593,0002,Healthcare,20231124
+100285,Sofia Novak,GB,London,81371,801 Park Blvd,+45-9428760,0002,Electronics,20220510
+100286,Lopez LLC,FR,Paris,13840,918 Market Ave,+8-8913550,0001,Electronics,20200811
+100287,Patel AG,IN,Mumbai,79951,836 Main St,+98-4681115,0001,Logistics,20211224
+100288,Nguyen Retail Group,IN,Mumbai,87537,29 Market Ave,+73-3384080,0001,Healthcare,20230710
+100289,Garcia Ltd,CN,Shenzhen,17362,239 Industrial Rd,+3-9832340,0001,Pharma,20180103
+100290,Mohammed Müller,AE,Dubai,52413,61 Main St,+19-3376537,0002,Manufacturing,20231126
+100291,Andersen & Sons,AE,Dubai,23242,345 Market Ave,+42-3289279,0001,Automotive,20221125
+100292,Tanaka & Sons,BR,Rio de Janeiro,56769,229 Industrial Rd,+49-6147639,0001,FMCG,20190606
+100293,Diallo Trading Co,IN,Delhi,84381,34 Industrial Rd,+78-6338793,0001,Healthcare,20190303
+100294,Chen LLC,BR,Sao Paulo,55457,328 Industrial Rd,+82-2488575,0001,Electronics,20230104
+100295,Chen Retail Group,DE,Munich,43640,806 Main St,+93-1021494,0001,Retail,20220430
+100296,Grace Novak,BR,Rio de Janeiro,59638,360 Park Blvd,+13-9044494,0002,Healthcare,20191029
+100297,Maria Kim,BR,Sao Paulo,12631,327 Market Ave,+14-2244876,0002,Electronics,20191128
+100298,Laura Chen,SG,Singapore,54295,609 Park Blvd,+91-1519979,0002,Logistics,20191107
+100299,Khan Retail Group,JP,Osaka,36941,998 Industrial Rd,+53-5450404,0001,FMCG,20210503
+100300,Diallo Partners,GB,London,74349,158 Main St,+47-1064014,0001,Logistics,20181225
+100301,Smith LLC,FR,Lyon,32391,654 Market Ave,+11-8945197,0001,Manufacturing,20210617
+100302,Rossi Ltd,SG,Singapore,94130,558 Park Blvd,+24-7224691,0001,Logistics,20220222
+100303,Ali Holdings,IN,Bangalore,44524,232 Market Ave,+73-2034137,0001,Automotive,20190201
+100304,Tanaka Trading Co,US,Dallas,87296,233 Main St,+50-9767475,0001,Logistics,20230429
+100305,Chen Trading Co,JP,Tokyo,14551,515 Industrial Rd,+16-8533636,0001,Automotive,20191116
+100306,Costa Ltd,GB,London,99538,446 Industrial Rd,+81-3480985,0001,FMCG,20210802
+100307,Andersen Partners,US,New York,52746,878 Market Ave,+67-8686601,0001,Retail,20231111
+100308,Johnson & Sons,SG,Singapore,87061,597 Main St,+14-2694338,0001,FMCG,20211109
+100309,Novak & Sons,SG,Singapore,89817,485 Main St,+23-5620682,0001,Logistics,20190813
+100310,Nguyen LLC,JP,Osaka,16460,764 Park Blvd,+35-7248518,0001,Retail,20211015
+100311,Novak Ltd,FR,Lyon,39878,138 Market Ave,+96-8434162,0001,Electronics,20210108
+100312,Silva Trading Co,SG,Singapore,73499,778 Market Ave,+8-9644791,0001,Automotive,20180926
+100313,Ibrahim & Sons,FR,Lyon,13794,178 Industrial Rd,+26-1966829,0001,Healthcare,20180516
+100314,David Rossi,BR,Sao Paulo,58280,844 Park Blvd,+65-7659586,0002,Manufacturing,20180506
+100315,Ali Inc,GB,Manchester,72204,601 Market Ave,+45-3743303,0001,FMCG,20190106
+100316,Müller & Sons,FR,Paris,38091,878 Industrial Rd,+83-4776753,0001,Healthcare,20210107
+100317,James Novak,SG,Singapore,27342,663 Industrial Rd,+77-1141997,0002,Healthcare,20201030
+100318,Carlos Costa,JP,Osaka,59345,873 Market Ave,+59-5227836,0002,Healthcare,20230327
+100319,Smith Partners,FR,Lyon,96816,990 Market Ave,+72-5742531,0001,FMCG,20190319
+100320,Rossi Retail Group,BR,Sao Paulo,46291,268 Market Ave,+25-3515396,0001,Healthcare,20180821
+100321,Johnson GmbH,JP,Osaka,95904,510 Market Ave,+34-8022366,0001,Logistics,20220510
+100322,Kenji Silva,DE,Hamburg,54979,744 Industrial Rd,+88-9969688,0002,Pharma,20220108
+100323,Laura Müller,CN,Shenzhen,48506,100 Park Blvd,+17-5339457,0002,Automotive,20211006
+100324,Kim Trading Co,US,New York,53426,381 Market Ave,+75-5933359,0001,Pharma,20190428
+100325,Kenji Diallo,BR,Sao Paulo,91350,73 Park Blvd,+25-9396617,0002,Manufacturing,20220413
+100326,Johnson Inc,CN,Shenzhen,36253,351 Park Blvd,+73-8676774,0001,Automotive,20210719
+100327,Müller Retail Group,IN,Mumbai,93165,60 Main St,+58-5589036,0001,Healthcare,20191122
+100328,Chen Inc,JP,Tokyo,90541,445 Park Blvd,+52-8197852,0001,Pharma,20220420
+100329,Kowalski GmbH,DE,Berlin,52233,776 Industrial Rd,+3-1069186,0001,Healthcare,20200715
+100330,Andersen Partners,AE,Abu Dhabi,87158,314 Industrial Rd,+9-1767026,0001,FMCG,20210406
+100331,Johnson Retail Group,BR,Rio de Janeiro,74248,368 Industrial Rd,+22-7767788,0001,Retail,20200724
+100332,Smith & Sons,GB,London,76143,174 Main St,+47-1626854,0001,Logistics,20201113
+100333,Garcia Ltd,CN,Shanghai,95664,857 Main St,+7-2942630,0001,Logistics,20221225
+100334,Novak Inc,SG,Singapore,36934,712 Main St,+39-8061051,0001,Manufacturing,20231102
+100335,Khan Partners,FR,Paris,90962,121 Market Ave,+15-2782809,0001,Pharma,20200324
+100336,Ahmed Silva,JP,Tokyo,56913,721 Park Blvd,+38-3690622,0002,Retail,20230727
+100337,Smith GmbH,GB,Manchester,98032,92 Main St,+74-9289690,0001,Automotive,20190104
+100338,Fatima Rossi,CN,Shanghai,94454,237 Park Blvd,+38-5431282,0002,Pharma,20180725
+100339,Emma Kowalski,US,New York,98705,321 Park Blvd,+95-2944497,0002,Manufacturing,20180707
+100340,Müller Retail Group,DE,Berlin,56861,916 Park Blvd,+80-5501484,0001,Manufacturing,20220307
+100341,Andersen Holdings,AE,Dubai,45629,856 Park Blvd,+89-9023619,0001,Logistics,20191115
+100342,Garcia Inc,US,New York,23593,427 Park Blvd,+73-8351152,0001,Automotive,20220405
+100343,John Novak,AE,Dubai,73979,116 Park Blvd,+57-1771287,0002,Manufacturing,20201207
+100344,Ahmed Diallo,AE,Dubai,84057,230 Market Ave,+67-9776214,0002,Manufacturing,20221108
+100345,Andersen Inc,GB,Manchester,83183,914 Main St,+2-3632804,0001,Pharma,20230724
+100346,Mohammed Patel,IN,Mumbai,53371,994 Market Ave,+7-9504862,0002,Healthcare,20220331
+100347,Ali & Sons,SG,Singapore,68733,91 Park Blvd,+58-6302632,0001,Manufacturing,20230731
+100348,Garcia Partners,DE,Berlin,81971,1 Main St,+78-6110305,0001,Healthcare,20230212
+100349,Priya Ali,AE,Abu Dhabi,53512,574 Park Blvd,+92-7095071,0002,Pharma,20190413
+100350,Nguyen Retail Group,US,Dallas,93055,988 Market Ave,+71-9757456,0001,Electronics,20190312
+100351,Costa Ltd,DE,Berlin,43330,626 Industrial Rd,+25-3025778,0001,Logistics,20200602
+100352,Fatima Costa,BR,Sao Paulo,16094,949 Main St,+99-8558212,0002,Pharma,20230828
+100353,Garcia Partners,IN,Bangalore,66729,859 Park Blvd,+66-3972963,0001,Automotive,20190610
+100354,Lopez Retail Group,US,Chicago,76074,903 Park Blvd,+54-5164755,0001,FMCG,20220618
+100355,Johnson Inc,AE,Abu Dhabi,64099,617 Market Ave,+90-6266549,0001,Healthcare,20200402
+100356,Johnson Inc,GB,Manchester,76046,556 Market Ave,+91-2936178,0001,Electronics,20230522
+100357,Tanaka AG,JP,Osaka,65363,828 Main St,+67-2786278,0001,Retail,20220410
+100358,Silva AG,IN,Mumbai,31094,294 Market Ave,+19-2040738,0001,FMCG,20200415
+100359,Ali Ltd,CN,Shanghai,90754,889 Industrial Rd,+96-7524435,0001,Healthcare,20230924
+100360,Liu Costa,FR,Paris,99803,321 Main St,+2-5216804,0002,Healthcare,20221220
+100361,Laura Lopez,GB,Manchester,35751,795 Industrial Rd,+38-8529864,0002,Automotive,20181102
+100362,Fatima Andersen,IN,Mumbai,15326,439 Market Ave,+72-5433204,0002,Automotive,20191022
+100363,Ali Inc,JP,Osaka,15235,158 Market Ave,+77-1853212,0001,FMCG,20230703
+100364,Nguyen Partners,JP,Osaka,38830,980 Industrial Rd,+67-2143811,0001,Automotive,20220831
+100365,Patel LLC,CN,Shenzhen,96944,340 Market Ave,+47-5925360,0001,Healthcare,20231213
+100366,Kowalski Holdings,BR,Sao Paulo,41502,927 Industrial Rd,+6-6384429,0001,Logistics,20190410
+100367,Kim GmbH,SG,Singapore,77746,842 Market Ave,+66-9535166,0001,Pharma,20230617
+100368,David Nguyen,DE,Munich,77357,85 Main St,+22-9945709,0002,Retail,20180926
+100369,Grace Khan,GB,London,36945,551 Park Blvd,+83-2209981,0002,Automotive,20180408
+100370,Chen GmbH,BR,Rio de Janeiro,33329,814 Market Ave,+72-2181822,0001,Healthcare,20201125
+100371,Andersen Trading Co,SG,Singapore,51471,18 Park Blvd,+87-2984841,0001,Retail,20180917
+100372,Wei Kowalski,JP,Tokyo,75907,109 Market Ave,+88-6055825,0002,Manufacturing,20210227
+100373,Smith Holdings,BR,Rio de Janeiro,30489,547 Industrial Rd,+18-7559766,0001,FMCG,20190814
+100374,James Tanaka,FR,Lyon,82754,145 Main St,+6-1084386,0002,Logistics,20181215
+100375,Sofia Silva,FR,Paris,64087,928 Industrial Rd,+21-4086885,0002,Healthcare,20201101
+100376,Diallo GmbH,GB,London,81939,473 Main St,+38-2130159,0001,FMCG,20190207
+100377,Sofia Johnson,GB,Manchester,97988,672 Industrial Rd,+13-5783807,0002,Manufacturing,20200303
+100378,Lopez AG,AE,Abu Dhabi,86568,157 Market Ave,+41-8185805,0001,Automotive,20180120
+100379,Grace Rossi,AE,Dubai,57118,138 Market Ave,+62-8765307,0002,Pharma,20220109
+100380,Müller & Sons,FR,Lyon,20744,862 Market Ave,+18-4295580,0001,FMCG,20181110
+100381,James Diallo,US,New York,85877,415 Industrial Rd,+5-5372416,0002,Pharma,20190901
+100382,Diallo AG,AE,Abu Dhabi,27548,476 Main St,+51-7104651,0001,Retail,20200905
+100383,John Ali,JP,Tokyo,30869,184 Industrial Rd,+95-9111841,0002,Electronics,20180615
+100384,Rossi Retail Group,GB,Manchester,40673,44 Industrial Rd,+67-7060792,0001,Logistics,20230408
+100385,Nguyen Ltd,BR,Sao Paulo,78337,649 Market Ave,+95-5417710,0001,Automotive,20220323
+100386,Chen Partners,SG,Singapore,42975,386 Industrial Rd,+67-7808902,0001,Electronics,20211114
+100387,James Ibrahim,BR,Rio de Janeiro,28214,451 Industrial Rd,+30-2293325,0002,FMCG,20200516
+100388,Lopez Ltd,IN,Mumbai,96652,236 Park Blvd,+43-2901507,0001,Pharma,20230516
+100389,Costa GmbH,BR,Sao Paulo,41938,45 Industrial Rd,+74-3703298,0001,Automotive,20231001
+100390,Müller AG,DE,Hamburg,33597,530 Park Blvd,+77-1312392,0001,FMCG,20181218
+100391,Novak Holdings,GB,Manchester,32356,225 Park Blvd,+77-3394312,0001,Automotive,20230924
+100392,Mohammed Ali,FR,Paris,88188,605 Main St,+30-7345333,0002,Logistics,20190626
+100393,Ibrahim Trading Co,US,New York,29603,621 Main St,+23-8983760,0001,Retail,20231217
+100394,Johnson & Sons,CN,Shanghai,80685,848 Main St,+87-8239315,0001,Logistics,20220226
+100395,Patel Holdings,DE,Hamburg,59969,359 Main St,+55-3246185,0001,FMCG,20230509
+100396,Tanaka Trading Co,GB,London,43791,194 Main St,+91-1119354,0001,Manufacturing,20231030
+100397,Nguyen Trading Co,DE,Munich,57483,110 Industrial Rd,+55-5255251,0001,FMCG,20221001
+100398,Andersen LLC,JP,Osaka,64162,566 Park Blvd,+23-7211142,0001,Pharma,20201105
+100399,Liu Johnson,FR,Lyon,96413,122 Industrial Rd,+58-3714471,0002,Manufacturing,20200528
+100400,Laura Lopez,CN,Shenzhen,99727,724 Main St,+21-7528076,0002,Retail,20190109
+100401,Grace Chen,IN,Bangalore,18399,270 Industrial Rd,+48-2342843,0002,Retail,20220424
+100402,Aisha Garcia,SG,Singapore,32973,656 Park Blvd,+57-1179690,0002,Healthcare,20231024
+100403,Lopez Partners,FR,Paris,77608,716 Industrial Rd,+79-3843451,0001,Retail,20220113
+100404,Wei Rossi,GB,London,62354,362 Park Blvd,+52-4360650,0002,Retail,20181009
+100405,Tanaka & Sons,US,Dallas,55625,356 Market Ave,+29-4263591,0001,Pharma,20220713
+100406,Costa Partners,JP,Tokyo,23954,573 Main St,+65-5936726,0001,Electronics,20190425
+100407,Kenji Rossi,CN,Shenzhen,68034,990 Park Blvd,+73-9113963,0002,Healthcare,20211023
+100408,James Novak,BR,Rio de Janeiro,25239,265 Main St,+49-4697401,0002,Healthcare,20210717
+100409,Smith AG,SG,Singapore,42539,295 Main St,+52-6737688,0001,Manufacturing,20200102
+100410,Diallo AG,BR,Rio de Janeiro,33957,970 Industrial Rd,+64-4349848,0001,Healthcare,20200918
+100411,Patel & Sons,FR,Paris,56665,160 Main St,+16-2316802,0001,Pharma,20180128
+100412,Sofia Lopez,CN,Shanghai,51342,505 Market Ave,+63-4068080,0002,FMCG,20220618
+100413,Costa Holdings,GB,London,80879,34 Market Ave,+51-3932663,0001,Pharma,20190509
+100414,Smith GmbH,CN,Shenzhen,98356,216 Park Blvd,+75-2690268,0001,Electronics,20220121
+100415,Rossi LLC,JP,Osaka,45311,483 Market Ave,+47-4085559,0001,Pharma,20221003
+100416,Sofia Kowalski,GB,Manchester,62506,287 Park Blvd,+24-3200150,0002,Healthcare,20190214
+100417,Andersen LLC,FR,Paris,29116,820 Industrial Rd,+61-1163448,0001,Automotive,20220923
+100418,Ahmed Tanaka,BR,Sao Paulo,51383,805 Park Blvd,+39-5210645,0002,Retail,20220620
+100419,Silva AG,US,Dallas,72460,860 Main St,+58-6614605,0001,FMCG,20220118
+100420,Costa Ltd,AE,Abu Dhabi,56018,889 Industrial Rd,+74-3928275,0001,FMCG,20211225
+100421,Omar Chen,AE,Abu Dhabi,59947,629 Market Ave,+60-3430151,0002,Automotive,20211013
+100422,Wei Chen,SG,Singapore,31233,352 Industrial Rd,+41-6316334,0002,FMCG,20201231
+100423,Ali Retail Group,JP,Osaka,86928,534 Park Blvd,+53-3807132,0001,Automotive,20180405
+100424,Rossi Ltd,IN,Delhi,37600,171 Park Blvd,+14-2603125,0001,Manufacturing,20230423
+100425,Andersen Partners,CN,Shanghai,20911,107 Market Ave,+80-3605071,0001,Manufacturing,20220516
+100426,Kim Holdings,FR,Paris,92114,130 Industrial Rd,+68-3862327,0001,Retail,20180524
+100427,Omar Tanaka,AE,Abu Dhabi,45705,562 Park Blvd,+18-3970181,0002,Pharma,20221117
+100428,Elena Tanaka,CN,Shenzhen,39770,825 Main St,+57-6165171,0002,Electronics,20220816
+100429,Smith Partners,FR,Paris,27865,353 Market Ave,+61-9977469,0001,Retail,20230708
+100430,Costa AG,BR,Rio de Janeiro,88250,237 Main St,+71-7268704,0001,Healthcare,20220814
+100431,Müller Trading Co,CN,Shenzhen,59592,226 Market Ave,+11-8084001,0001,Healthcare,20231018
+100432,Tanaka AG,JP,Osaka,64120,193 Main St,+24-3292170,0001,FMCG,20190329
+100433,Lopez Holdings,BR,Rio de Janeiro,34613,329 Main St,+20-1832687,0001,Retail,20200201
+100434,Ali GmbH,US,Chicago,40514,93 Industrial Rd,+2-9280890,0001,Healthcare,20211101
+100435,Elena Kowalski,SG,Singapore,70776,714 Main St,+43-2345920,0002,Automotive,20180818
+100436,Novak Inc,FR,Lyon,35191,918 Market Ave,+49-1211652,0001,Manufacturing,20201016
+100437,Garcia LLC,SG,Singapore,70402,753 Main St,+67-4497162,0001,Pharma,20220513
+100438,Garcia Partners,FR,Lyon,78278,126 Market Ave,+62-6013251,0001,Healthcare,20220116
+100439,Khan LLC,DE,Hamburg,92956,445 Market Ave,+2-3807840,0001,FMCG,20190506
+100440,Garcia & Sons,SG,Singapore,72294,705 Industrial Rd,+48-2501223,0001,Healthcare,20191008
+100441,Nguyen GmbH,BR,Sao Paulo,17834,365 Industrial Rd,+90-9998515,0001,Manufacturing,20190531
+100442,Tanaka Retail Group,BR,Sao Paulo,67503,751 Industrial Rd,+3-7337911,0001,Electronics,20190706
+100443,Ali Partners,FR,Paris,48628,556 Park Blvd,+25-4131076,0001,Electronics,20210818
+100444,Aisha Tanaka,BR,Rio de Janeiro,31016,71 Industrial Rd,+58-5960564,0002,FMCG,20220212
+100445,Ahmed Andersen,BR,Sao Paulo,34318,905 Main St,+80-7108168,0002,Healthcare,20210806
+100446,Liu Silva,US,Dallas,78690,700 Park Blvd,+99-3585897,0002,FMCG,20210814
+100447,Ibrahim Ltd,SG,Singapore,15737,856 Industrial Rd,+23-1524686,0001,Healthcare,20190315
+100448,Diallo Trading Co,BR,Sao Paulo,96235,502 Market Ave,+7-7146400,0001,Healthcare,20181018
+100449,Chen Holdings,DE,Berlin,93744,63 Market Ave,+72-7978536,0001,Electronics,20180827
+100450,Chen AG,JP,Osaka,20215,968 Industrial Rd,+67-2629390,0001,Manufacturing,20200804
+100451,Ibrahim LLC,CN,Shenzhen,84714,641 Industrial Rd,+72-7965641,0001,Manufacturing,20220106
+100452,Anna Müller,BR,Rio de Janeiro,82085,412 Market Ave,+85-3653760,0002,Pharma,20211214
+100453,Grace Costa,AE,Abu Dhabi,52395,624 Industrial Rd,+73-4589118,0002,Logistics,20201106
+100454,Andersen GmbH,AE,Abu Dhabi,14543,292 Main St,+67-3266362,0001,FMCG,20180127
+100455,Nguyen GmbH,FR,Paris,46170,942 Industrial Rd,+13-1633110,0001,Pharma,20211227
+100456,Diallo LLC,IN,Mumbai,40539,263 Market Ave,+12-7707501,0001,Healthcare,20181113
+100457,Diallo Ltd,AE,Abu Dhabi,88018,658 Market Ave,+5-7401281,0001,Manufacturing,20180818
+100458,Grace Costa,AE,Abu Dhabi,25799,891 Industrial Rd,+96-1191837,0002,Logistics,20180810
+100459,Diallo Inc,FR,Paris,52838,515 Industrial Rd,+20-1847581,0001,Logistics,20221231
+100460,Kim Trading Co,JP,Tokyo,29400,136 Market Ave,+11-8983516,0001,Retail,20220624
+100461,Costa Inc,FR,Paris,27677,493 Industrial Rd,+63-7632348,0001,Healthcare,20231118
+100462,Costa Retail Group,GB,London,99749,947 Main St,+15-7938755,0001,Logistics,20220205
+100463,Lopez GmbH,AE,Dubai,49953,174 Market Ave,+79-8419054,0001,Automotive,20221210
+100464,Kowalski Inc,DE,Berlin,21247,116 Main St,+32-3477610,0001,FMCG,20180226
+100465,Novak GmbH,AE,Dubai,53499,215 Industrial Rd,+27-9778944,0001,FMCG,20230602
+100466,Smith Trading Co,JP,Tokyo,86415,928 Main St,+33-3857489,0001,Retail,20210309
+100467,Smith Ltd,GB,Manchester,60940,677 Market Ave,+85-7043474,0001,Manufacturing,20180320
+100468,Andersen Partners,FR,Lyon,23055,926 Market Ave,+63-9918107,0001,Manufacturing,20200203
+100469,Smith GmbH,GB,Manchester,42426,945 Market Ave,+43-9219709,0001,Logistics,20191006
+100470,Kowalski AG,DE,Munich,40959,514 Market Ave,+8-5323142,0001,Logistics,20180501
+100471,Nguyen Trading Co,CN,Shenzhen,96105,141 Main St,+94-7412371,0001,Healthcare,20220906
+100472,Kim & Sons,GB,London,53160,460 Industrial Rd,+27-3324928,0001,Healthcare,20190720
+100473,Johnson & Sons,FR,Paris,30715,326 Main St,+72-9941610,0001,Manufacturing,20200125
+100474,Mohammed Costa,AE,Dubai,63903,311 Park Blvd,+96-5593537,0002,Automotive,20200209
+100475,Lopez & Sons,US,New York,44978,621 Industrial Rd,+77-4895376,0001,Healthcare,20180417
+100476,Novak Inc,AE,Dubai,75840,867 Park Blvd,+92-7273997,0001,Automotive,20220507
+100477,Silva LLC,BR,Rio de Janeiro,14224,419 Main St,+35-7929728,0001,Healthcare,20200410
+100478,Ali & Sons,GB,London,74217,705 Market Ave,+59-5140345,0001,Logistics,20220717
+100479,Liu Nguyen,DE,Hamburg,61662,627 Main St,+67-2834023,0002,Pharma,20230215
+100480,Andersen GmbH,DE,Berlin,83098,397 Main St,+25-5885179,0001,Pharma,20220619
+100481,Costa AG,FR,Lyon,90364,942 Main St,+89-9673311,0001,Automotive,20230314
+100482,Fatima Müller,BR,Sao Paulo,86735,961 Industrial Rd,+51-7938373,0002,Electronics,20230121
+100483,Silva Holdings,DE,Berlin,21820,257 Market Ave,+89-3751363,0001,Manufacturing,20190109
+100484,Kowalski Ltd,US,Dallas,78657,725 Park Blvd,+94-9584338,0001,Automotive,20220401
+100485,Müller Retail Group,CN,Shenzhen,84120,893 Industrial Rd,+21-3426109,0001,Automotive,20180730
+100486,Ali AG,SG,Singapore,92110,186 Main St,+17-4403286,0001,Retail,20201102
+100487,Novak Partners,DE,Munich,10753,623 Park Blvd,+31-4638539,0001,Pharma,20230202
+100488,Lopez GmbH,SG,Singapore,42075,904 Market Ave,+80-4483580,0001,Retail,20200128
+100489,Garcia Inc,IN,Mumbai,14250,684 Market Ave,+43-2471406,0001,Retail,20190323
+100490,Kim & Sons,SG,Singapore,96628,709 Industrial Rd,+59-7042962,0001,Retail,20190117
+100491,Andersen Ltd,FR,Lyon,66010,864 Main St,+38-8898995,0001,Automotive,20190515
+100492,Ibrahim LLC,FR,Lyon,37400,627 Main St,+14-9874251,0001,Manufacturing,20230605
+100493,Nguyen AG,JP,Osaka,78864,589 Market Ave,+17-9328158,0001,Pharma,20230711
+100494,Kim LLC,IN,Delhi,10207,122 Main St,+60-2978465,0001,Healthcare,20220826
+100495,Tanaka LLC,SG,Singapore,11480,656 Industrial Rd,+89-5724912,0001,FMCG,20181005
+100496,Nguyen GmbH,FR,Lyon,24920,703 Market Ave,+44-7644605,0001,Retail,20191221
+100497,Elena Novak,GB,Manchester,14660,662 Industrial Rd,+62-3606949,0002,Pharma,20211004
+100498,Maria Ibrahim,BR,Rio de Janeiro,49235,579 Market Ave,+72-9990666,0002,Retail,20200503
+100499,Sofia Chen,JP,Osaka,29569,288 Main St,+44-7295495,0002,Automotive,20220515
